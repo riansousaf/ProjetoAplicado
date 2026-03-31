@@ -1,0 +1,16 @@
+{
+    "id_cliente": "ee3b2ff1-b630-4782-8a0b-89a1c1ac1cb9",
+    "cadastro": {
+        "nome": "Maria Alice Novais",
+        "cpf": "430.587.612-44",
+        "dt_nascimento": "1999-02-13"
+    },
+    "contato": {
+        "email": "renansousa@example.org",
+        "tel": "51 5941 9971"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

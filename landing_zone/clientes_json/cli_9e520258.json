@@ -1,0 +1,16 @@
+{
+    "id_cliente": "9e520258-2ccb-4e8c-acb2-7d7109efa816",
+    "cadastro": {
+        "nome": "Vinícius Rocha",
+        "cpf": "538.460.129-98",
+        "dt_nascimento": "1984-08-17"
+    },
+    "contato": {
+        "email": "ejesus@example.org",
+        "tel": "71 1651-7363"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+    }
+}

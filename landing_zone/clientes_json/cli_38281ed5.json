@@ -1,0 +1,16 @@
+{
+    "id_cliente": "38281ed5-b6a4-43be-8395-ef30cb891701",
+    "cadastro": {
+        "nome": "Ana Laura Mendes",
+        "cpf": "329.716.584-73",
+        "dt_nascimento": "1974-04-11"
+    },
+    "contato": {
+        "email": "erick95@example.net",
+        "tel": "+55 (081) 8779-9399"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "PR"
+    }
+}

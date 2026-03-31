@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e4160206-41df-4394-b717-86759b345255",
+    "cadastro": {
+        "nome": "Sr. Gael Henrique Carvalho",
+        "cpf": "052.367.891-68",
+        "dt_nascimento": "1995-09-20"
+    },
+    "contato": {
+        "email": "guerrasophia@example.com",
+        "tel": "0800-186-3056"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "SP"
+    }
+}

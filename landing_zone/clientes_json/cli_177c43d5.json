@@ -1,0 +1,16 @@
+{
+    "id_cliente": "177c43d5-b24d-4aa6-b0f3-6d15154ffb4b",
+    "cadastro": {
+        "nome": "Dra. Mariane da Paz",
+        "cpf": "365.702.891-95",
+        "dt_nascimento": "1970-02-06"
+    },
+    "contato": {
+        "email": "arthur-gabriel47@example.org",
+        "tel": "+55 (031) 8475 8164"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "BA"
+    }
+}

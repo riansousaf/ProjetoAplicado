@@ -1,0 +1,16 @@
+{
+    "id_cliente": "01b73ae0-c16e-4692-881e-ec60d1299521",
+    "cadastro": {
+        "nome": "Srta. Luiza Andrade",
+        "cpf": "415.368.270-53",
+        "dt_nascimento": "1991-05-03"
+    },
+    "contato": {
+        "email": "maria-luisaviana@example.org",
+        "tel": "0300-043-5875"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4c760474-12d6-49b2-8057-e1a3ff396338",
+    "cadastro": {
+        "nome": "Isis Caldeira",
+        "cpf": "871.402.693-78",
+        "dt_nascimento": "1987-09-29"
+    },
+    "contato": {
+        "email": "gabriela46@example.net",
+        "tel": "(051) 6815 5647"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+    }
+}

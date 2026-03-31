@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4a41b643-b325-4883-a0e8-11db3de9216c",
+    "cadastro": {
+        "nome": "Dante Casa Grande",
+        "cpf": "457.186.903-75",
+        "dt_nascimento": "2004-01-19"
+    },
+    "contato": {
+        "email": "esther33@example.com",
+        "tel": "+55 61 6915-1876"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "SP"
+    }
+}

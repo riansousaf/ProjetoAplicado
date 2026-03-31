@@ -1,0 +1,16 @@
+{
+    "id_cliente": "3b882ae6-969c-4595-a56a-f0843b61579f",
+    "cadastro": {
+        "nome": "Anthony Mendes",
+        "cpf": "758.241.309-14",
+        "dt_nascimento": "2003-04-18"
+    },
+    "contato": {
+        "email": "daparecida@example.org",
+        "tel": "+55 21 0244-0065"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "BA"
+    }
+}

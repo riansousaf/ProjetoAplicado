@@ -1,0 +1,16 @@
+{
+    "id_cliente": "6277f142-5a25-4204-b360-010a4b87d7c9",
+    "cadastro": {
+        "nome": "Ana Julia Novais",
+        "cpf": "489.136.075-57",
+        "dt_nascimento": "1987-10-05"
+    },
+    "contato": {
+        "email": "oaparecida@example.org",
+        "tel": "(031) 2193 2100"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "MG"
+    }
+}

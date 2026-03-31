@@ -1,0 +1,16 @@
+{
+    "id_cliente": "6d9c04f6-e54f-4e77-8d13-a8dde0ad2664",
+    "cadastro": {
+        "nome": "Joaquim Machado",
+        "cpf": "162.597.380-21",
+        "dt_nascimento": "1999-08-10"
+    },
+    "contato": {
+        "email": "da-rosaclarice@example.org",
+        "tel": "(081) 4925-3728"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+    }
+}

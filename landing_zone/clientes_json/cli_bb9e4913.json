@@ -1,0 +1,16 @@
+{
+    "id_cliente": "bb9e4913-c3c5-47df-9d4d-4d2e707fac0d",
+    "cadastro": {
+        "nome": "Gabrielly Montenegro",
+        "cpf": "617.205.384-17",
+        "dt_nascimento": "1961-05-21"
+    },
+    "contato": {
+        "email": "raul04@example.com",
+        "tel": "+55 61 0341-3598"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "BA"
+    }
+}

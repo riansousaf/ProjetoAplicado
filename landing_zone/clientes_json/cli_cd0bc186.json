@@ -1,0 +1,16 @@
+{
+    "id_cliente": "cd0bc186-8f74-4661-815f-d262d6481b95",
+    "cadastro": {
+        "nome": "Vinicius da Rosa",
+        "cpf": "703.165.249-99",
+        "dt_nascimento": "1961-06-16"
+    },
+    "contato": {
+        "email": "machadomaria-luisa@example.com",
+        "tel": "84 0140 5721"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "PR"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "03b43d7b-eeb6-43c7-baad-5a1b73704b4f",
+    "cadastro": {
+        "nome": "João Guilherme Aparecida",
+        "cpf": "469.185.302-24",
+        "dt_nascimento": "1990-04-21"
+    },
+    "contato": {
+        "email": "lfogaca@example.com",
+        "tel": "41 4028-1432"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "SP"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "c96ed592-3f33-4965-a2e1-4ffe0f0f2fac",
+    "cadastro": {
+        "nome": "Ana Laura Azevedo",
+        "cpf": "973.058.216-59",
+        "dt_nascimento": "1957-09-13"
+    },
+    "contato": {
+        "email": "vcavalcante@example.org",
+        "tel": "51 2752 1596"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "2b9dca90-f148-4e89-b1c1-2d48b14cb3d0",
+    "cadastro": {
+        "nome": "Dra. Maria Laura Vargas",
+        "cpf": "152.367.908-59",
+        "dt_nascimento": "2005-02-18"
+    },
+    "contato": {
+        "email": "cunhaelisa@example.net",
+        "tel": "31 6559 7246"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RJ"
+    }
+}

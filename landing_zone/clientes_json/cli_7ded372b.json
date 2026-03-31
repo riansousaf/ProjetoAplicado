@@ -1,0 +1,16 @@
+{
+    "id_cliente": "7ded372b-fd77-4ef6-8c9a-9a33ecde79a8",
+    "cadastro": {
+        "nome": "Lunna Marques",
+        "cpf": "862.490.735-74",
+        "dt_nascimento": "1959-06-10"
+    },
+    "contato": {
+        "email": "leaolucas@example.org",
+        "tel": "+55 (081) 1933 9749"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "PR"
+    }
+}

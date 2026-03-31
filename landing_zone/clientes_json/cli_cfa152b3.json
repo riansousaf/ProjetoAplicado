@@ -1,0 +1,16 @@
+{
+    "id_cliente": "cfa152b3-e02b-4b93-9b5c-fc9d2b99af14",
+    "cadastro": {
+        "nome": "Rafaela Pacheco",
+        "cpf": "159.378.246-28",
+        "dt_nascimento": "1997-05-07"
+    },
+    "contato": {
+        "email": "raquelda-rosa@example.com",
+        "tel": "(071) 3213-0143"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RS"
+    }
+}

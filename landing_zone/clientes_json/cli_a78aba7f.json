@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a78aba7f-0269-489f-868d-51e881be7c8a",
+    "cadastro": {
+        "nome": "Sara Nunes",
+        "cpf": "457.203.986-00",
+        "dt_nascimento": "1980-11-18"
+    },
+    "contato": {
+        "email": "brayanfogaca@example.com",
+        "tel": "(071) 1736-3434"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "BA"
+    }
+}

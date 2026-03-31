@@ -1,0 +1,16 @@
+{
+    "id_cliente": "b25200d4-7c6d-44b5-b9f0-78c55dadd83c",
+    "cadastro": {
+        "nome": "Dr. Gabriel Cardoso",
+        "cpf": "652.190.784-02",
+        "dt_nascimento": "1969-12-07"
+    },
+    "contato": {
+        "email": "raparecida@example.net",
+        "tel": "51 6943 9786"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "SP"
+    }
+}

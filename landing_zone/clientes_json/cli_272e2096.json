@@ -1,0 +1,16 @@
+{
+    "id_cliente": "272e2096-6728-4e08-9c73-638a2490ea16",
+    "cadastro": {
+        "nome": "Henrique Guerra",
+        "cpf": "483.517.026-17",
+        "dt_nascimento": "1972-06-08"
+    },
+    "contato": {
+        "email": "isis07@example.com",
+        "tel": "+55 (051) 5614 0642"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RS"
+    }
+}

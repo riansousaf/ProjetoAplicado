@@ -1,0 +1,16 @@
+{
+    "id_cliente": "be85b066-c53f-40d3-99e1-e87ed2212129",
+    "cadastro": {
+        "nome": "Carlos Eduardo da Mota",
+        "cpf": "746.851.320-17",
+        "dt_nascimento": "1976-12-25"
+    },
+    "contato": {
+        "email": "otto60@example.org",
+        "tel": "(021) 7786-6434"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}

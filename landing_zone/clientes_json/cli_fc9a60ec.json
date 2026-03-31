@@ -1,0 +1,16 @@
+{
+    "id_cliente": "fc9a60ec-3193-4727-bb79-2f9a86a14a5d",
+    "cadastro": {
+        "nome": "Dom Barros",
+        "cpf": "297.861.035-21",
+        "dt_nascimento": "2001-07-13"
+    },
+    "contato": {
+        "email": "xda-mata@example.com",
+        "tel": "81 0524 9966"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+    }
+}

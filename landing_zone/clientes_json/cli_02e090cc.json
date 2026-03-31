@@ -1,0 +1,16 @@
+{
+    "id_cliente": "02e090cc-2a97-49cf-9fbf-ebf074ab2f2a",
+    "cadastro": {
+        "nome": "Sra. Anna Liz Alves",
+        "cpf": "594.087.621-85",
+        "dt_nascimento": "1956-04-26"
+    },
+    "contato": {
+        "email": "bvasconcelos@example.com",
+        "tel": "+55 21 9444 9158"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

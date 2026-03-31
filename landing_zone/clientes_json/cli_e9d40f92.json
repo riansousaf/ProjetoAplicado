@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e9d40f92-06a6-472b-81cd-ad0145e85192",
+    "cadastro": {
+        "nome": "Isabela Pereira",
+        "cpf": "071.435.926-25",
+        "dt_nascimento": "1978-10-27"
+    },
+    "contato": {
+        "email": "joao-pedro73@example.net",
+        "tel": "0500-176-3651"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+    }
+}

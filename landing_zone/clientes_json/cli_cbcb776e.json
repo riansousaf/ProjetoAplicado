@@ -1,0 +1,16 @@
+{
+    "id_cliente": "cbcb776e-c67b-46bb-ba57-f533aaf955c6",
+    "cadastro": {
+        "nome": "Helena Melo",
+        "cpf": "570.841.239-97",
+        "dt_nascimento": "1985-10-01"
+    },
+    "contato": {
+        "email": "apollo82@example.org",
+        "tel": "61 6370 0851"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RJ"
+    }
+}

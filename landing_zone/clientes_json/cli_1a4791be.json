@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1a4791be-ed0f-4db0-8529-838bfdb2b792",
+    "cadastro": {
+        "nome": "Lorena Pastor",
+        "cpf": "698.430.715-57",
+        "dt_nascimento": "1984-09-07"
+    },
+    "contato": {
+        "email": "da-costajoao-lucas@example.org",
+        "tel": "(071) 3718 0493"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "MG"
+    }
+}

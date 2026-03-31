@@ -1,0 +1,16 @@
+{
+    "id_cliente": "916122e4-baad-468a-8852-da886e09173d",
+    "cadastro": {
+        "nome": "José Cavalcanti",
+        "cpf": "082.735.169-03",
+        "dt_nascimento": "1967-01-10"
+    },
+    "contato": {
+        "email": "antonella25@example.com",
+        "tel": "(051) 2012 5552"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "BA"
+    }
+}

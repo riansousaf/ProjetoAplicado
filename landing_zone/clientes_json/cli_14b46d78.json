@@ -1,0 +1,16 @@
+{
+    "id_cliente": "14b46d78-9840-4f8a-afcb-6b9e7f460751",
+    "cadastro": {
+        "nome": "Gabrielly Carvalho",
+        "cpf": "546.329.018-06",
+        "dt_nascimento": "1998-01-24"
+    },
+    "contato": {
+        "email": "caleb97@example.com",
+        "tel": "(061) 5670 8841"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RJ"
+    }
+}

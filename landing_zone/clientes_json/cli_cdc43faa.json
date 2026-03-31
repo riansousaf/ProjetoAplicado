@@ -1,0 +1,16 @@
+{
+    "id_cliente": "cdc43faa-db51-4ea4-8a1a-f654dacf9f94",
+    "cadastro": {
+        "nome": "Aylla Gonçalves",
+        "cpf": "573.408.692-47",
+        "dt_nascimento": "1995-07-27"
+    },
+    "contato": {
+        "email": "maria-luisa91@example.com",
+        "tel": "(061) 9829-7618"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

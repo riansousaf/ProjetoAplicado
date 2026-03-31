@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1d5525a8-f581-40cf-b7f3-5681ccfcc155",
+    "cadastro": {
+        "nome": "Ester Porto",
+        "cpf": "243.598.176-73",
+        "dt_nascimento": "1971-10-31"
+    },
+    "contato": {
+        "email": "asafe05@example.org",
+        "tel": "+55 (061) 1064-3403"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}

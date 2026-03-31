@@ -1,0 +1,16 @@
+{
+    "id_cliente": "59ee700e-7905-41c2-92a9-3959890690ff",
+    "cadastro": {
+        "nome": "João Felipe Freitas",
+        "cpf": "654.189.023-42",
+        "dt_nascimento": "1987-05-09"
+    },
+    "contato": {
+        "email": "davipinto@example.net",
+        "tel": "0800-293-7071"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RJ"
+    }
+}

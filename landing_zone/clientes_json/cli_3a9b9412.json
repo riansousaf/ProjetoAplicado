@@ -1,0 +1,16 @@
+{
+    "id_cliente": "3a9b9412-3565-4c8c-baff-d46740691063",
+    "cadastro": {
+        "nome": "Maria Eduarda da Costa",
+        "cpf": "185.724.963-19",
+        "dt_nascimento": "1988-04-03"
+    },
+    "contato": {
+        "email": "wpires@example.net",
+        "tel": "+55 (011) 7701 3347"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "BA"
+    }
+}

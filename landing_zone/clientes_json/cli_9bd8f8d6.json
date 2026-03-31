@@ -1,0 +1,16 @@
+{
+    "id_cliente": "9bd8f8d6-5691-43de-81a5-9efdf4353bf5",
+    "cadastro": {
+        "nome": "Maria Eduarda Câmara",
+        "cpf": "317.429.806-78",
+        "dt_nascimento": "1967-12-06"
+    },
+    "contato": {
+        "email": "joana85@example.com",
+        "tel": "+55 (011) 8800-3782"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

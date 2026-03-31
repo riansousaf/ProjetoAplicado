@@ -1,0 +1,16 @@
+{
+    "id_cliente": "c1b7bbee-554b-4a85-9d59-7adbed824862",
+    "cadastro": {
+        "nome": "Henrique Aparecida",
+        "cpf": "724.651.093-16",
+        "dt_nascimento": "1974-04-27"
+    },
+    "contato": {
+        "email": "pastormaria-isis@example.net",
+        "tel": "84 9079-6852"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "PR"
+    }
+}

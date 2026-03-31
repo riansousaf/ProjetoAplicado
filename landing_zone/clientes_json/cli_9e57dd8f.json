@@ -1,0 +1,16 @@
+{
+    "id_cliente": "9e57dd8f-26a5-4a1c-aa3d-720bc65d3038",
+    "cadastro": {
+        "nome": "Luiz Felipe Moura",
+        "cpf": "653.974.012-34",
+        "dt_nascimento": "2002-04-05"
+    },
+    "contato": {
+        "email": "nicolasjesus@example.com",
+        "tel": "(031) 5605 3853"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "SP"
+    }
+}

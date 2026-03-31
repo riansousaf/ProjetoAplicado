@@ -1,0 +1,16 @@
+{
+    "id_cliente": "29811d24-4723-40ef-a5b0-891666229057",
+    "cadastro": {
+        "nome": "Sr. Carlos Eduardo Barros",
+        "cpf": "514.397.608-10",
+        "dt_nascimento": "2006-01-06"
+    },
+    "contato": {
+        "email": "piresmirella@example.com",
+        "tel": "+55 71 3545 6940"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+    }
+}

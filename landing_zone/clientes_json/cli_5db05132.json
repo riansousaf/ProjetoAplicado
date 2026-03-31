@@ -1,0 +1,16 @@
+{
+    "id_cliente": "5db05132-98ab-44f1-a143-f1e10ce702cc",
+    "cadastro": {
+        "nome": "Antony Marques",
+        "cpf": "526.037.194-16",
+        "dt_nascimento": "1959-03-07"
+    },
+    "contato": {
+        "email": "francisco38@example.org",
+        "tel": "+55 84 4760 8514"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

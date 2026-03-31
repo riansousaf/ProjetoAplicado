@@ -1,0 +1,16 @@
+{
+    "id_cliente": "0b927531-dc82-4c9b-a35a-f6d4971ac1f9",
+    "cadastro": {
+        "nome": "Bruna Costela",
+        "cpf": "869.257.401-58",
+        "dt_nascimento": "1995-01-15"
+    },
+    "contato": {
+        "email": "melothiago@example.net",
+        "tel": "(021) 8753-7259"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "PR"
+    }
+}

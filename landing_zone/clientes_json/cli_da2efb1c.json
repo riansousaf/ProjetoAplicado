@@ -1,0 +1,16 @@
+{
+    "id_cliente": "da2efb1c-bffa-4027-9381-6c29d8cf43bd",
+    "cadastro": {
+        "nome": "Levi Fogaça",
+        "cpf": "357.162.094-16",
+        "dt_nascimento": "1957-05-29"
+    },
+    "contato": {
+        "email": "camaraluiz-otavio@example.net",
+        "tel": "+55 (021) 1251 9757"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+    }
+}

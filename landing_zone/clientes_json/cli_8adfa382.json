@@ -1,0 +1,16 @@
+{
+    "id_cliente": "8adfa382-e286-461d-8ca4-5725355a802f",
+    "cadastro": {
+        "nome": "Ana Sophia Peixoto",
+        "cpf": "095.641.237-80",
+        "dt_nascimento": "1985-06-02"
+    },
+    "contato": {
+        "email": "cirinosophia@example.net",
+        "tel": "+55 (051) 0998 4537"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

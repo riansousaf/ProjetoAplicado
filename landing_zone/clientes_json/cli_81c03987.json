@@ -1,0 +1,16 @@
+{
+    "id_cliente": "81c03987-83d3-45a0-8f39-723d72e0cd93",
+    "cadastro": {
+        "nome": "Anthony Gabriel Albuquerque",
+        "cpf": "231.678.409-78",
+        "dt_nascimento": "2005-10-16"
+    },
+    "contato": {
+        "email": "gomesmaria-cecilia@example.org",
+        "tel": "71 2856 0499"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RJ"
+    }
+}

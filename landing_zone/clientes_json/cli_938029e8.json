@@ -1,0 +1,16 @@
+{
+    "id_cliente": "938029e8-2987-405d-9104-85fb4bf9917b",
+    "cadastro": {
+        "nome": "Dr. Pedro da Paz",
+        "cpf": "710.643.952-52",
+        "dt_nascimento": "2000-01-19"
+    },
+    "contato": {
+        "email": "benicio85@example.net",
+        "tel": "(011) 9186-1874"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "BA"
+    }
+}

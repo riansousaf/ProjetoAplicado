@@ -1,0 +1,16 @@
+{
+    "id_cliente": "3ef62090-be76-4912-8885-608fa7488390",
+    "cadastro": {
+        "nome": "Dra. Ayla Gonçalves",
+        "cpf": "789.435.016-84",
+        "dt_nascimento": "2001-07-15"
+    },
+    "contato": {
+        "email": "ester10@example.com",
+        "tel": "0900 630 1152"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "RJ"
+    }
+}

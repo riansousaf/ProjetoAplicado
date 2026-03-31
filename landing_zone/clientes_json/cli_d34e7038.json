@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d34e7038-3273-4b22-8406-8e0a627909fc",
+    "cadastro": {
+        "nome": "João Miguel Almeida",
+        "cpf": "054.986.213-70",
+        "dt_nascimento": "1960-06-18"
+    },
+    "contato": {
+        "email": "fariasbella@example.org",
+        "tel": "+55 81 6242-2720"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "PR"
+    }
+}

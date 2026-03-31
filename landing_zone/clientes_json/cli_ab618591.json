@@ -1,0 +1,16 @@
+{
+    "id_cliente": "ab618591-985e-40dd-a52d-95a882f94dbc",
+    "cadastro": {
+        "nome": "Sra. Anna Liz Castro",
+        "cpf": "971.506.342-06",
+        "dt_nascimento": "1993-03-05"
+    },
+    "contato": {
+        "email": "lucas-gabriel04@example.net",
+        "tel": "+55 (041) 1693-0504"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "SP"
+    }
+}

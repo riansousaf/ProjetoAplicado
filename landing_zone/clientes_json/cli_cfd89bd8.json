@@ -1,0 +1,16 @@
+{
+    "id_cliente": "cfd89bd8-2c28-443f-8d28-111b3eef532e",
+    "cadastro": {
+        "nome": "Stella Silva",
+        "cpf": "702.941.683-03",
+        "dt_nascimento": "1962-10-02"
+    },
+    "contato": {
+        "email": "enzo-gabrielcarvalho@example.com",
+        "tel": "+55 (031) 9603-8392"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "MG"
+    }
+}

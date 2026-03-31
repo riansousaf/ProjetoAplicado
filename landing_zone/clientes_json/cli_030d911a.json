@@ -1,0 +1,16 @@
+{
+    "id_cliente": "030d911a-2e9a-49ee-adfc-a47930524cfe",
+    "cadastro": {
+        "nome": "Cauã da Cunha",
+        "cpf": "492.760.815-85",
+        "dt_nascimento": "1965-01-21"
+    },
+    "contato": {
+        "email": "yasminsousa@example.org",
+        "tel": "0500 532 0379"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "SP"
+    }
+}

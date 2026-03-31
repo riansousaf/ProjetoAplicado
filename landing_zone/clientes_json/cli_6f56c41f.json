@@ -1,0 +1,16 @@
+{
+    "id_cliente": "6f56c41f-f70d-4f95-a43a-04ac75745ddb",
+    "cadastro": {
+        "nome": "Dra. Eloá Moraes",
+        "cpf": "321.870.645-90",
+        "dt_nascimento": "1995-04-18"
+    },
+    "contato": {
+        "email": "ateixeira@example.com",
+        "tel": "+55 31 1784 3185"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "SP"
+    }
+}

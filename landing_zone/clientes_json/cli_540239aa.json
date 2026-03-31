@@ -1,0 +1,16 @@
+{
+    "id_cliente": "540239aa-27ff-4b15-8e69-c01e6a51f63d",
+    "cadastro": {
+        "nome": "Alexia Lopes",
+        "cpf": "185.026.973-40",
+        "dt_nascimento": "1966-02-19"
+    },
+    "contato": {
+        "email": "xrocha@example.com",
+        "tel": "+55 71 5723 6780"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+    }
+}

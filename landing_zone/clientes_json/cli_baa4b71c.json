@@ -1,0 +1,16 @@
+{
+    "id_cliente": "baa4b71c-e683-4b9c-9e1f-c7ef53639124",
+    "cadastro": {
+        "nome": "Srta. Aylla da Mota",
+        "cpf": "782.310.945-04",
+        "dt_nascimento": "1966-07-30"
+    },
+    "contato": {
+        "email": "isis09@example.com",
+        "tel": "0900-549-6617"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}

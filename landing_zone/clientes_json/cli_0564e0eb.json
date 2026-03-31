@@ -1,0 +1,16 @@
+{
+    "id_cliente": "0564e0eb-afa9-4f7d-a7f2-a68d2a3d1417",
+    "cadastro": {
+        "nome": "Davi Luiz Vieira",
+        "cpf": "847.531.692-19",
+        "dt_nascimento": "2001-05-20"
+    },
+    "contato": {
+        "email": "ccirino@example.com",
+        "tel": "61 7539 4087"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "SP"
+    }
+}

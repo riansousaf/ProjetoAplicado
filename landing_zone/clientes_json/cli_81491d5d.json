@@ -1,0 +1,16 @@
+{
+    "id_cliente": "81491d5d-1c36-47ed-9f46-34232bc244c0",
+    "cadastro": {
+        "nome": "Dr. João Pedro Nogueira",
+        "cpf": "067.918.324-87",
+        "dt_nascimento": "1991-10-14"
+    },
+    "contato": {
+        "email": "antonellagarcia@example.com",
+        "tel": "+55 81 5694 7188"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}

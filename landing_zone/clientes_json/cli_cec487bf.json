@@ -1,0 +1,16 @@
+{
+    "id_cliente": "cec487bf-5523-457a-9e3c-64a84cb7852a",
+    "cadastro": {
+        "nome": "Marcos Vinicius Pastor",
+        "cpf": "096.517.823-40",
+        "dt_nascimento": "2001-11-26"
+    },
+    "contato": {
+        "email": "gomesjose@example.com",
+        "tel": "81 5735-6132"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "BA"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "9d76d38e-f5ee-4c0d-8b46-29427d2c4e83",
+    "cadastro": {
+        "nome": "Hadassa Leão",
+        "cpf": "201.348.659-60",
+        "dt_nascimento": "1985-11-12"
+    },
+    "contato": {
+        "email": "pedro-lucasda-mota@example.org",
+        "tel": "+55 (011) 9740 8613"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RS"
+    }
+}

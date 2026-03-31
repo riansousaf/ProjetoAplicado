@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e692cf10-e106-4e35-880e-3f4e16d419c0",
+    "cadastro": {
+        "nome": "Ana Laura da Rosa",
+        "cpf": "301.628.594-06",
+        "dt_nascimento": "1978-02-11"
+    },
+    "contato": {
+        "email": "marianemoraes@example.org",
+        "tel": "+55 41 0483-0461"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

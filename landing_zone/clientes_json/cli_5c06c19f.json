@@ -1,0 +1,16 @@
+{
+    "id_cliente": "5c06c19f-eff7-4627-9f28-d2d2c2f520b3",
+    "cadastro": {
+        "nome": "Bernardo Nogueira",
+        "cpf": "163.502.974-07",
+        "dt_nascimento": "1985-06-09"
+    },
+    "contato": {
+        "email": "vda-paz@example.org",
+        "tel": "+55 11 1440 7338"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RS"
+    }
+}

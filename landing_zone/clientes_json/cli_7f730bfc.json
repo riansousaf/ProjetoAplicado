@@ -1,0 +1,16 @@
+{
+    "id_cliente": "7f730bfc-5c97-44b8-b8f0-8d9891c64e7a",
+    "cadastro": {
+        "nome": "Dr. Luiz Felipe Aparecida",
+        "cpf": "234.957.106-80",
+        "dt_nascimento": "1993-01-27"
+    },
+    "contato": {
+        "email": "sofia83@example.com",
+        "tel": "+55 21 7124-7112"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

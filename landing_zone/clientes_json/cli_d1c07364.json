@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d1c07364-d529-4e9e-8c76-69da541644a3",
+    "cadastro": {
+        "nome": "Breno Garcia",
+        "cpf": "350.147.926-34",
+        "dt_nascimento": "1996-07-31"
+    },
+    "contato": {
+        "email": "xda-rocha@example.com",
+        "tel": "71 1388-5159"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+    }
+}

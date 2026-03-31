@@ -1,0 +1,16 @@
+{
+    "id_cliente": "698d0feb-57a1-49d3-a00e-f03194cd82f1",
+    "cadastro": {
+        "nome": "Emilly Fogaça",
+        "cpf": "167.945.280-02",
+        "dt_nascimento": "1999-10-26"
+    },
+    "contato": {
+        "email": "igarcia@example.net",
+        "tel": "(021) 2098 5430"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "MG"
+    }
+}

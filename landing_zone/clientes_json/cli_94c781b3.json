@@ -1,0 +1,16 @@
+{
+    "id_cliente": "94c781b3-a5cd-4508-865f-eaa0e4754e5e",
+    "cadastro": {
+        "nome": "Sra. Gabriela Azevedo",
+        "cpf": "423.175.980-41",
+        "dt_nascimento": "1978-10-10"
+    },
+    "contato": {
+        "email": "enrico15@example.com",
+        "tel": "81 2252-5362"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

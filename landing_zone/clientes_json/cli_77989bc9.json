@@ -1,0 +1,16 @@
+{
+    "id_cliente": "77989bc9-4af0-4974-9e0b-7e8100508fcf",
+    "cadastro": {
+        "nome": "Dr. José Pacheco",
+        "cpf": "729.013.458-32",
+        "dt_nascimento": "1982-03-01"
+    },
+    "contato": {
+        "email": "andraderenan@example.com",
+        "tel": "+55 51 2049 8164"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "SP"
+    }
+}

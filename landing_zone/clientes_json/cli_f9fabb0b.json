@@ -1,0 +1,16 @@
+{
+    "id_cliente": "f9fabb0b-7b97-41a5-bcc6-a64080c99111",
+    "cadastro": {
+        "nome": "Oliver da Rocha",
+        "cpf": "780.692.345-47",
+        "dt_nascimento": "1992-06-29"
+    },
+    "contato": {
+        "email": "igor52@example.net",
+        "tel": "(021) 4087-9291"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "BA"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "aab79a43-5840-4b4f-a5a9-8afdb52de998",
+    "cadastro": {
+        "nome": "Lorena Barbosa",
+        "cpf": "473.082.961-13",
+        "dt_nascimento": "2002-05-06"
+    },
+    "contato": {
+        "email": "emanuel28@example.net",
+        "tel": "0900-618-8484"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "aa3026ab-4e00-4f11-a10d-099f2cff4718",
+    "cadastro": {
+        "nome": "Luiz Fernando Mendonça",
+        "cpf": "054.196.837-84",
+        "dt_nascimento": "1969-08-07"
+    },
+    "contato": {
+        "email": "alexandre67@example.net",
+        "tel": "+55 (051) 1349-7309"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "MG"
+    }
+}

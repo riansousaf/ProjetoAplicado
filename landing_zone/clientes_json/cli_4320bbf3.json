@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4320bbf3-44aa-4187-9314-3ad6a672c99a",
+    "cadastro": {
+        "nome": "Nicolas Novaes",
+        "cpf": "618.092.543-70",
+        "dt_nascimento": "1975-02-10"
+    },
+    "contato": {
+        "email": "nina56@example.com",
+        "tel": "+55 81 3892 6835"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "SP"
+    }
+}

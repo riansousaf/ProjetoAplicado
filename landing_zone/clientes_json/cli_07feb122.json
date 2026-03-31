@@ -1,0 +1,16 @@
+{
+    "id_cliente": "07feb122-3006-438d-a405-12e055e446af",
+    "cadastro": {
+        "nome": "Ana Cecília Fogaça",
+        "cpf": "215.379.840-04",
+        "dt_nascimento": "1988-07-28"
+    },
+    "contato": {
+        "email": "anna-liz24@example.net",
+        "tel": "(051) 0447-5320"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "PR"
+    }
+}

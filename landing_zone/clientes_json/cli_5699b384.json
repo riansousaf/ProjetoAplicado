@@ -1,0 +1,16 @@
+{
+    "id_cliente": "5699b384-2b1c-44a9-bd2e-df0c18d9f1a1",
+    "cadastro": {
+        "nome": "Maitê Camargo",
+        "cpf": "854.139.067-57",
+        "dt_nascimento": "1977-10-23"
+    },
+    "contato": {
+        "email": "melomarcos-vinicius@example.net",
+        "tel": "+55 81 8837-9963"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "RS"
+    }
+}

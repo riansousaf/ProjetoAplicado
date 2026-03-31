@@ -1,0 +1,16 @@
+{
+    "id_cliente": "7ded8ee7-078a-409b-aaeb-16180bf7d5f1",
+    "cadastro": {
+        "nome": "Nicolas Sá",
+        "cpf": "859.270.436-74",
+        "dt_nascimento": "1972-03-27"
+    },
+    "contato": {
+        "email": "eloaharagao@example.org",
+        "tel": "0500-246-7800"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RJ"
+    }
+}

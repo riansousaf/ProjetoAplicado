@@ -1,0 +1,16 @@
+{
+    "id_cliente": "27712385-c7b4-4f36-b274-c0e81950737e",
+    "cadastro": {
+        "nome": "Vitor Marques",
+        "cpf": "617.895.324-00",
+        "dt_nascimento": "1991-12-18"
+    },
+    "contato": {
+        "email": "alexandre30@example.org",
+        "tel": "+55 11 1986 5577"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "SP"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d92c729e-e002-41c5-8dbf-e2d949677ad5",
+    "cadastro": {
+        "nome": "Maria Isis Silva",
+        "cpf": "382.196.705-68",
+        "dt_nascimento": "1983-01-20"
+    },
+    "contato": {
+        "email": "barbosapedro-lucas@example.net",
+        "tel": "+55 (031) 7634-9268"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "SP"
+    }
+}

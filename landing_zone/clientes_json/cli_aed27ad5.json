@@ -1,0 +1,16 @@
+{
+    "id_cliente": "aed27ad5-9f8f-4635-80bb-dab5c3b9be8b",
+    "cadastro": {
+        "nome": "Ana Cecília da Luz",
+        "cpf": "387.294.160-78",
+        "dt_nascimento": "1957-03-04"
+    },
+    "contato": {
+        "email": "samaria-cecilia@example.com",
+        "tel": "+55 (084) 0956 4499"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RJ"
+    }
+}

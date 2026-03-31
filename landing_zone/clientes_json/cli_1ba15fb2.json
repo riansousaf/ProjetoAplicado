@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1ba15fb2-095b-476f-878e-2861278bde07",
+    "cadastro": {
+        "nome": "Rafael Gomes",
+        "cpf": "485.762.930-56",
+        "dt_nascimento": "1980-10-31"
+    },
+    "contato": {
+        "email": "luara59@example.org",
+        "tel": "(041) 7395 9639"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RJ"
+    }
+}

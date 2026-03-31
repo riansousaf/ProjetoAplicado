@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e64ff5c7-266a-4629-9758-ad6541a8189b",
+    "cadastro": {
+        "nome": "Dr. Vitor Gabriel Camargo",
+        "cpf": "937.086.125-40",
+        "dt_nascimento": "1985-09-21"
+    },
+    "contato": {
+        "email": "ocamargo@example.org",
+        "tel": "(021) 1572-6992"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "MG"
+    }
+}

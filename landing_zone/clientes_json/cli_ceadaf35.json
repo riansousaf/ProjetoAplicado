@@ -1,0 +1,16 @@
+{
+    "id_cliente": "ceadaf35-7048-4e4b-9064-dc51607af560",
+    "cadastro": {
+        "nome": "Guilherme Sá",
+        "cpf": "137.580.426-07",
+        "dt_nascimento": "1962-03-17"
+    },
+    "contato": {
+        "email": "hadassada-rosa@example.org",
+        "tel": "+55 11 0755-7164"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RJ"
+    }
+}

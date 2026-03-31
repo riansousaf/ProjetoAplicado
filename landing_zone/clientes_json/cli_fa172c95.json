@@ -1,0 +1,16 @@
+{
+    "id_cliente": "fa172c95-fb70-4898-a1bf-e9910f81bc7a",
+    "cadastro": {
+        "nome": "Sra. Maria da Paz",
+        "cpf": "976.431.085-01",
+        "dt_nascimento": "1981-10-11"
+    },
+    "contato": {
+        "email": "felipeferreira@example.com",
+        "tel": "+55 (051) 8705-9903"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "BA"
+    }
+}

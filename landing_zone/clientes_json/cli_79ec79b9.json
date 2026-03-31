@@ -1,0 +1,16 @@
+{
+    "id_cliente": "79ec79b9-8d80-4f88-a0f7-d14c7af40736",
+    "cadastro": {
+        "nome": "Emanuelly Ramos",
+        "cpf": "985.032.764-29",
+        "dt_nascimento": "1985-02-24"
+    },
+    "contato": {
+        "email": "theo97@example.org",
+        "tel": "51 9921 3454"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "BA"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e7e7bd2c-6a5b-4171-bc37-f64c40d1a3e8",
+    "cadastro": {
+        "nome": "Lorena Lopes",
+        "cpf": "928.710.346-13",
+        "dt_nascimento": "1961-09-28"
+    },
+    "contato": {
+        "email": "carlos-eduardolima@example.org",
+        "tel": "(041) 0716 6754"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

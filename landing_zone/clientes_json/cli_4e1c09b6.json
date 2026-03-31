@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4e1c09b6-4223-4394-b50b-3f2e9c82b52b",
+    "cadastro": {
+        "nome": "Benjamim Borges",
+        "cpf": "921.643.857-64",
+        "dt_nascimento": "1967-11-26"
+    },
+    "contato": {
+        "email": "ana-laura82@example.org",
+        "tel": "+55 (041) 0495-3286"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "BA"
+    }
+}

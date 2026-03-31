@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e13e3b17-1d1d-4ca2-9f42-ad8c7b05b518",
+    "cadastro": {
+        "nome": "Enrico Macedo",
+        "cpf": "507.681.234-53",
+        "dt_nascimento": "1992-10-17"
+    },
+    "contato": {
+        "email": "pedrocavalcanti@example.org",
+        "tel": "(084) 4882-4225"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "MG"
+    }
+}

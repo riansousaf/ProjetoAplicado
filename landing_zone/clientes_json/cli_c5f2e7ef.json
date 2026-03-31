@@ -1,0 +1,16 @@
+{
+    "id_cliente": "c5f2e7ef-79b7-4e7d-b44d-b4746d4eb875",
+    "cadastro": {
+        "nome": "João da Mata",
+        "cpf": "160.435.789-48",
+        "dt_nascimento": "2002-09-23"
+    },
+    "contato": {
+        "email": "ceciliapeixoto@example.net",
+        "tel": "51 8637 0460"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "SP"
+    }
+}

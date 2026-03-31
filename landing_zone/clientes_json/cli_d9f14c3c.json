@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d9f14c3c-024b-4d6a-9b11-a1e81c85d8fa",
+    "cadastro": {
+        "nome": "Sr. Paulo Costa",
+        "cpf": "291.837.645-00",
+        "dt_nascimento": "1984-11-21"
+    },
+    "contato": {
+        "email": "slopes@example.org",
+        "tel": "+55 (071) 6343-9354"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "SP"
+    }
+}

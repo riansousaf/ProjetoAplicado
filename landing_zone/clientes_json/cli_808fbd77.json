@@ -1,0 +1,16 @@
+{
+    "id_cliente": "808fbd77-cf6f-448d-bd06-289b9647f67d",
+    "cadastro": {
+        "nome": "Ana Laura Sales",
+        "cpf": "429.358.701-23",
+        "dt_nascimento": "1975-06-05"
+    },
+    "contato": {
+        "email": "stellagarcia@example.net",
+        "tel": "+55 (021) 4912-6834"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RJ"
+    }
+}

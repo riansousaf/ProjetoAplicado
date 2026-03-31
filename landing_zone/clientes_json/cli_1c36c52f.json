@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1c36c52f-adc2-433b-a7d3-53b164005dce",
+    "cadastro": {
+        "nome": "João da Costa",
+        "cpf": "567.983.402-29",
+        "dt_nascimento": "2004-07-26"
+    },
+    "contato": {
+        "email": "yuri74@example.com",
+        "tel": "21 3270-8360"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "139039b5-59ac-4146-9060-96f1ff2f83ab",
+    "cadastro": {
+        "nome": "Valentim Pereira",
+        "cpf": "132.685.049-06",
+        "dt_nascimento": "1987-10-02"
+    },
+    "contato": {
+        "email": "luan78@example.com",
+        "tel": "(081) 2608-5987"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RJ"
+    }
+}

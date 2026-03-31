@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d4410a28-b841-4f5c-a9f2-54f65a9d9bce",
+    "cadastro": {
+        "nome": "Ana Sophia Pacheco",
+        "cpf": "412.370.695-99",
+        "dt_nascimento": "1957-04-23"
+    },
+    "contato": {
+        "email": "ester21@example.net",
+        "tel": "+55 71 7369 2770"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "BA"
+    }
+}

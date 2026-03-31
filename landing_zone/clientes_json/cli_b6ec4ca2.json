@@ -1,0 +1,16 @@
+{
+    "id_cliente": "b6ec4ca2-af90-4ca0-bf26-18bb7c64148c",
+    "cadastro": {
+        "nome": "Diogo Monteiro",
+        "cpf": "371.096.285-40",
+        "dt_nascimento": "1961-05-07"
+    },
+    "contato": {
+        "email": "aparecidahelena@example.org",
+        "tel": "41 9421 1306"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "8bd49204-cbb1-4ab4-9fde-6b4a4a5a573e",
+    "cadastro": {
+        "nome": "Francisco Rodrigues",
+        "cpf": "473.206.185-08",
+        "dt_nascimento": "1967-03-30"
+    },
+    "contato": {
+        "email": "jose-miguel70@example.org",
+        "tel": "+55 (061) 2031 2291"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "MG"
+    }
+}

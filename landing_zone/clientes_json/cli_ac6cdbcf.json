@@ -1,0 +1,16 @@
+{
+    "id_cliente": "ac6cdbcf-b231-4c13-8988-acb9349d8456",
+    "cadastro": {
+        "nome": "Alana Pires",
+        "cpf": "962.473.501-80",
+        "dt_nascimento": "2000-09-04"
+    },
+    "contato": {
+        "email": "sousajuan@example.com",
+        "tel": "51 9748 6002"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

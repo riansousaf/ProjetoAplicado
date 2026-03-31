@@ -1,0 +1,16 @@
+{
+    "id_cliente": "5673fda0-77b6-40b0-8455-03f0df04ea3b",
+    "cadastro": {
+        "nome": "Srta. Aurora Caldeira",
+        "cpf": "714.296.803-69",
+        "dt_nascimento": "2006-08-19"
+    },
+    "contato": {
+        "email": "cavalcantijade@example.org",
+        "tel": "+55 (051) 7744-9744"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}

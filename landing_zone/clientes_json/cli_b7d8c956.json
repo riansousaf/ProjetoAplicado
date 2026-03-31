@@ -1,0 +1,16 @@
+{
+    "id_cliente": "b7d8c956-6c2c-4d96-8bd8-8b7b0a159afd",
+    "cadastro": {
+        "nome": "Manuella da Paz",
+        "cpf": "248.761.035-26",
+        "dt_nascimento": "1967-02-28"
+    },
+    "contato": {
+        "email": "casa-granderaul@example.org",
+        "tel": "(011) 8014 7356"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "PR"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "94806bd8-3f9f-4676-96c3-d343eebf6578",
+    "cadastro": {
+        "nome": "Sr. Vitor Hugo Freitas",
+        "cpf": "693.045.728-00",
+        "dt_nascimento": "1963-03-10"
+    },
+    "contato": {
+        "email": "julia27@example.com",
+        "tel": "+55 71 2533 3865"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

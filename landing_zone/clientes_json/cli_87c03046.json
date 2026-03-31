@@ -1,0 +1,16 @@
+{
+    "id_cliente": "87c03046-73c9-4d5a-8f72-03932fccf582",
+    "cadastro": {
+        "nome": "Davi Luiz Duarte",
+        "cpf": "982.316.507-68",
+        "dt_nascimento": "1958-07-19"
+    },
+    "contato": {
+        "email": "danteguerra@example.com",
+        "tel": "(021) 6591 8009"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "837924f0-1841-4db9-94f3-e1983acad99e",
+    "cadastro": {
+        "nome": "Ravi Lucca da Paz",
+        "cpf": "934.176.025-99",
+        "dt_nascimento": "1956-08-07"
+    },
+    "contato": {
+        "email": "maria-alicepimenta@example.com",
+        "tel": "+55 41 3534-5978"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "da84d54a-f46b-4801-9831-0b164181c8ea",
+    "cadastro": {
+        "nome": "João Pedro Oliveira",
+        "cpf": "365.790.124-80",
+        "dt_nascimento": "1992-11-10"
+    },
+    "contato": {
+        "email": "mourapaulo@example.net",
+        "tel": "+55 (041) 1596-9018"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "SP"
+    }
+}

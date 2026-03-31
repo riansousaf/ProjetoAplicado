@@ -1,0 +1,16 @@
+{
+    "id_cliente": "05d6e3d9-c446-4bd4-9cf8-568fd2485e36",
+    "cadastro": {
+        "nome": "Josué Duarte",
+        "cpf": "981.350.426-98",
+        "dt_nascimento": "1990-10-26"
+    },
+    "contato": {
+        "email": "camaramaria-julia@example.org",
+        "tel": "41 0433 9370"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

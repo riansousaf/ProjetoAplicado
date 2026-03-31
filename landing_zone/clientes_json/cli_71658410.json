@@ -1,0 +1,16 @@
+{
+    "id_cliente": "71658410-c48f-4f35-81a0-80df355830e5",
+    "cadastro": {
+        "nome": "Ana Cecília Correia",
+        "cpf": "810.645.973-00",
+        "dt_nascimento": "1985-10-01"
+    },
+    "contato": {
+        "email": "marqueslorena@example.org",
+        "tel": "+55 (031) 2852-8932"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

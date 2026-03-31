@@ -1,0 +1,16 @@
+{
+    "id_cliente": "75e232e9-926c-4044-be68-7521c843e5f3",
+    "cadastro": {
+        "nome": "Dra. Caroline Cunha",
+        "cpf": "829.135.407-32",
+        "dt_nascimento": "1968-09-30"
+    },
+    "contato": {
+        "email": "igor00@example.net",
+        "tel": "(011) 0752 8721"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

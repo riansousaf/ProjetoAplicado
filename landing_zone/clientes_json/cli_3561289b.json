@@ -1,0 +1,16 @@
+{
+    "id_cliente": "3561289b-946b-4a83-813f-a9fb9364ad05",
+    "cadastro": {
+        "nome": "Aylla Azevedo",
+        "cpf": "273.680.519-40",
+        "dt_nascimento": "2003-12-24"
+    },
+    "contato": {
+        "email": "cda-cunha@example.net",
+        "tel": "21 8724-6605"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+    }
+}

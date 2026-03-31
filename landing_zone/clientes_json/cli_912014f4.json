@@ -1,0 +1,16 @@
+{
+    "id_cliente": "912014f4-dd11-4dae-80e7-4fab90d6dd57",
+    "cadastro": {
+        "nome": "Dra. Ester Marques",
+        "cpf": "472.308.956-00",
+        "dt_nascimento": "2006-07-05"
+    },
+    "contato": {
+        "email": "leticiasampaio@example.org",
+        "tel": "+55 (021) 0380-7683"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "RS"
+    }
+}

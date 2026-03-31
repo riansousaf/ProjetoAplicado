@@ -1,0 +1,16 @@
+{
+    "id_cliente": "7f68ead1-99c1-4788-af1f-d0a279313542",
+    "cadastro": {
+        "nome": "Thales Cunha",
+        "cpf": "094.526.187-01",
+        "dt_nascimento": "1997-08-21"
+    },
+    "contato": {
+        "email": "yvasconcelos@example.net",
+        "tel": "+55 (021) 3878-7984"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RJ"
+    }
+}

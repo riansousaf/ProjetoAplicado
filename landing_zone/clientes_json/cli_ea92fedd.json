@@ -1,0 +1,16 @@
+{
+    "id_cliente": "ea92fedd-f349-40cc-8a2f-351f935a4fcc",
+    "cadastro": {
+        "nome": "Gael Henrique Teixeira",
+        "cpf": "239.065.487-83",
+        "dt_nascimento": "1955-06-26"
+    },
+    "contato": {
+        "email": "viniciusfernandes@example.com",
+        "tel": "+55 41 2177-7216"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+    }
+}

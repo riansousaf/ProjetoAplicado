@@ -1,0 +1,16 @@
+{
+    "id_cliente": "12b389ac-6ba3-47fc-862e-52256fe14d09",
+    "cadastro": {
+        "nome": "Heitor Leão",
+        "cpf": "537.406.198-48",
+        "dt_nascimento": "2004-09-17"
+    },
+    "contato": {
+        "email": "nina10@example.org",
+        "tel": "+55 (081) 9411-8598"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "SP"
+    }
+}

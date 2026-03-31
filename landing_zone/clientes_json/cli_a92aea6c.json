@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a92aea6c-252d-4518-9770-9cdebe5a08cd",
+    "cadastro": {
+        "nome": "Oliver Sampaio",
+        "cpf": "257.139.460-61",
+        "dt_nascimento": "2001-02-03"
+    },
+    "contato": {
+        "email": "benjamin26@example.org",
+        "tel": "+55 31 9181-5867"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "SP"
+    }
+}

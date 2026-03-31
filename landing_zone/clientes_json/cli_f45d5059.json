@@ -1,0 +1,16 @@
+{
+    "id_cliente": "f45d5059-41c4-47db-ba9b-8e634efea235",
+    "cadastro": {
+        "nome": "Clara Aparecida",
+        "cpf": "508.143.679-84",
+        "dt_nascimento": "1972-10-03"
+    },
+    "contato": {
+        "email": "isabellycosta@example.com",
+        "tel": "+55 21 8059-9808"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}

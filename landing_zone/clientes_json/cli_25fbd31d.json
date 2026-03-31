@@ -1,0 +1,16 @@
+{
+    "id_cliente": "25fbd31d-5dac-4617-87fa-2b9e200d1fa6",
+    "cadastro": {
+        "nome": "Maitê Santos",
+        "cpf": "182.649.053-15",
+        "dt_nascimento": "1978-03-26"
+    },
+    "contato": {
+        "email": "caua26@example.net",
+        "tel": "+55 (071) 4367 7066"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

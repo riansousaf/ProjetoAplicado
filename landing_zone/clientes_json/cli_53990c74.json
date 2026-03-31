@@ -1,0 +1,16 @@
+{
+    "id_cliente": "53990c74-9273-45c2-b013-7f68b21ef8e5",
+    "cadastro": {
+        "nome": "Asafe Teixeira",
+        "cpf": "832.605.971-40",
+        "dt_nascimento": "1987-01-09"
+    },
+    "contato": {
+        "email": "fonsecalara@example.com",
+        "tel": "(071) 4180 5367"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "PR"
+    }
+}

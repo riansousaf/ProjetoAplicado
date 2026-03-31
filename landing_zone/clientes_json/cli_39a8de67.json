@@ -1,0 +1,16 @@
+{
+    "id_cliente": "39a8de67-fce7-4409-83f5-dd0050f813ff",
+    "cadastro": {
+        "nome": "Oliver Almeida",
+        "cpf": "086.914.723-40",
+        "dt_nascimento": "1982-07-18"
+    },
+    "contato": {
+        "email": "britoana-sophia@example.org",
+        "tel": "11 5823 3517"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

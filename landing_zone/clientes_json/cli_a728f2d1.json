@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a728f2d1-572e-4cf9-a608-c2c8cc32568b",
+    "cadastro": {
+        "nome": "Luigi Andrade",
+        "cpf": "423.971.065-07",
+        "dt_nascimento": "1996-06-08"
+    },
+    "contato": {
+        "email": "emillyviana@example.org",
+        "tel": "84 9338 1352"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "SP"
+    }
+}

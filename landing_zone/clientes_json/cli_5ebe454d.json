@@ -1,0 +1,16 @@
+{
+    "id_cliente": "5ebe454d-77c7-4ec8-a513-3d3bf0d1f94b",
+    "cadastro": {
+        "nome": "Henry Brito",
+        "cpf": "260.731.459-34",
+        "dt_nascimento": "1955-10-28"
+    },
+    "contato": {
+        "email": "gabriellyteixeira@example.com",
+        "tel": "(051) 5206-3707"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RS"
+    }
+}

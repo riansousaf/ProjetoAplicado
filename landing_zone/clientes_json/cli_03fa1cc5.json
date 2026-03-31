@@ -1,0 +1,16 @@
+{
+    "id_cliente": "03fa1cc5-1495-40ae-a935-d5511d538e71",
+    "cadastro": {
+        "nome": "Srta. Lara Macedo",
+        "cpf": "907.615.824-01",
+        "dt_nascimento": "2004-05-20"
+    },
+    "contato": {
+        "email": "gda-mata@example.org",
+        "tel": "(021) 3766 8925"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

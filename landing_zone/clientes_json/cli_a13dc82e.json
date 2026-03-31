@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a13dc82e-7295-4f3e-bf44-1b6c49234043",
+    "cadastro": {
+        "nome": "Luiz Gustavo Novais",
+        "cpf": "623.784.590-92",
+        "dt_nascimento": "1995-08-01"
+    },
+    "contato": {
+        "email": "agatha69@example.org",
+        "tel": "0300 084 6130"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+    }
+}

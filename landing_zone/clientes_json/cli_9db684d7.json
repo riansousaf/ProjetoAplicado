@@ -1,0 +1,16 @@
+{
+    "id_cliente": "9db684d7-cbd2-4f58-aa85-a9c9446864f9",
+    "cadastro": {
+        "nome": "Ana Cecília Castro",
+        "cpf": "657.038.249-74",
+        "dt_nascimento": "1988-09-27"
+    },
+    "contato": {
+        "email": "siqueiraisabella@example.com",
+        "tel": "+55 84 9286 3872"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RJ"
+    }
+}

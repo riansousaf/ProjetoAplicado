@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d6ff6018-60ae-4206-be87-06df51411e70",
+    "cadastro": {
+        "nome": "Maria Alice Carvalho",
+        "cpf": "590.821.476-02",
+        "dt_nascimento": "1994-02-06"
+    },
+    "contato": {
+        "email": "maria11@example.org",
+        "tel": "+55 21 4456 2960"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+    }
+}

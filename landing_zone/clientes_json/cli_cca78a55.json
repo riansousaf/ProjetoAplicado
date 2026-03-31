@@ -1,0 +1,16 @@
+{
+    "id_cliente": "cca78a55-f502-4703-a762-f45996664fd8",
+    "cadastro": {
+        "nome": "Srta. Marcela Garcia",
+        "cpf": "286.107.439-69",
+        "dt_nascimento": "2000-05-17"
+    },
+    "contato": {
+        "email": "diegoda-mata@example.org",
+        "tel": "+55 11 4821-2033"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

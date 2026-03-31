@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a2a4693c-7087-4aa1-a661-5ee6a964e26c",
+    "cadastro": {
+        "nome": "Lara da Mota",
+        "cpf": "238.497.056-92",
+        "dt_nascimento": "1964-07-25"
+    },
+    "contato": {
+        "email": "vnunes@example.org",
+        "tel": "(031) 2509 1230"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RS"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "915df6e7-3f64-489c-9d40-b73c3932c846",
+    "cadastro": {
+        "nome": "Dra. Maria Fernanda Sampaio",
+        "cpf": "492.675.183-64",
+        "dt_nascimento": "1991-09-15"
+    },
+    "contato": {
+        "email": "zmoreira@example.org",
+        "tel": "(031) 0237 7383"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "ca159929-b8b3-4a50-b590-310f727c33f3",
+    "cadastro": {
+        "nome": "Sra. Julia Lopes",
+        "cpf": "107.639.485-00",
+        "dt_nascimento": "1970-06-23"
+    },
+    "contato": {
+        "email": "qmelo@example.net",
+        "tel": "21 0830 1574"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "SP"
+    }
+}

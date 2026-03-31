@@ -1,0 +1,16 @@
+{
+    "id_cliente": "ec3c6bfe-2216-489c-817f-469888c6cd36",
+    "cadastro": {
+        "nome": "Sophie Novais",
+        "cpf": "675.980.214-49",
+        "dt_nascimento": "1983-04-01"
+    },
+    "contato": {
+        "email": "ester08@example.org",
+        "tel": "+55 (031) 7200-4096"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "SP"
+    }
+}

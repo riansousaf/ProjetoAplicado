@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a8e94c2e-b5ef-40cc-8a06-9584eab3a768",
+    "cadastro": {
+        "nome": "Anthony Gabriel Porto",
+        "cpf": "614.752.903-06",
+        "dt_nascimento": "1989-08-19"
+    },
+    "contato": {
+        "email": "pachecomarcos-vinicius@example.org",
+        "tel": "+55 (011) 0754-2663"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+    }
+}

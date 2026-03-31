@@ -1,0 +1,16 @@
+{
+    "id_cliente": "528fad9d-856c-4cc6-8151-e76316fc9dac",
+    "cadastro": {
+        "nome": "Julia Barros",
+        "cpf": "095.274.368-00",
+        "dt_nascimento": "1983-03-09"
+    },
+    "contato": {
+        "email": "ysiqueira@example.org",
+        "tel": "+55 (051) 5564 0944"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

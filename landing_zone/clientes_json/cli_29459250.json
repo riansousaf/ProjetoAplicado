@@ -1,0 +1,16 @@
+{
+    "id_cliente": "29459250-3713-4680-85e2-08edc01e0ac4",
+    "cadastro": {
+        "nome": "Guilherme Guerra",
+        "cpf": "691.470.528-30",
+        "dt_nascimento": "1998-11-12"
+    },
+    "contato": {
+        "email": "hduarte@example.org",
+        "tel": "+55 (041) 6136 9009"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

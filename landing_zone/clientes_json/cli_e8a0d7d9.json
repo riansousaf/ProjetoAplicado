@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e8a0d7d9-a57f-43f1-b781-cd7f6710fa04",
+    "cadastro": {
+        "nome": "Mariah Cirino",
+        "cpf": "025.791.638-59",
+        "dt_nascimento": "1966-01-13"
+    },
+    "contato": {
+        "email": "alexandre28@example.org",
+        "tel": "+55 (021) 9707 6019"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "SP"
+    }
+}

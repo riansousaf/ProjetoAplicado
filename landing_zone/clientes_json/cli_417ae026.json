@@ -1,0 +1,16 @@
+{
+    "id_cliente": "417ae026-c5bf-4bdf-bceb-d188d2449e87",
+    "cadastro": {
+        "nome": "Luiz Gustavo Montenegro",
+        "cpf": "280.364.519-05",
+        "dt_nascimento": "2004-10-25"
+    },
+    "contato": {
+        "email": "kmacedo@example.com",
+        "tel": "+55 31 3484-4972"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "BA"
+    }
+}

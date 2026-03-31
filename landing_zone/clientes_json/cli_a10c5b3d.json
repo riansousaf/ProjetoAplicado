@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a10c5b3d-66b1-4c22-beb0-f568df34aaf2",
+    "cadastro": {
+        "nome": "Sr. Henry Silva",
+        "cpf": "615.803.294-89",
+        "dt_nascimento": "1996-02-20"
+    },
+    "contato": {
+        "email": "macedoheloisa@example.com",
+        "tel": "+55 41 8295-0424"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

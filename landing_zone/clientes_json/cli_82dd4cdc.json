@@ -1,0 +1,16 @@
+{
+    "id_cliente": "82dd4cdc-e7c8-4d2b-bbea-2eb1cfe57fca",
+    "cadastro": {
+        "nome": "João Lucas Moreira",
+        "cpf": "718.965.402-01",
+        "dt_nascimento": "1991-04-03"
+    },
+    "contato": {
+        "email": "ecirino@example.org",
+        "tel": "+55 41 0745-4141"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RS"
+    }
+}

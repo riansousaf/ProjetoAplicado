@@ -1,0 +1,16 @@
+{
+    "id_cliente": "3fe2af04-637d-4f7c-ba6f-27923a906ce2",
+    "cadastro": {
+        "nome": "Dr. Antony Lopes",
+        "cpf": "167.843.290-31",
+        "dt_nascimento": "1993-10-13"
+    },
+    "contato": {
+        "email": "qferreira@example.com",
+        "tel": "+55 (061) 4772 6703"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "PR"
+    }
+}

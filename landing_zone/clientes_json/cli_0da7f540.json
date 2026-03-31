@@ -1,0 +1,16 @@
+{
+    "id_cliente": "0da7f540-0395-42a4-99cf-9d41f8c1c03c",
+    "cadastro": {
+        "nome": "Enzo Gabriel Dias",
+        "cpf": "903.548.126-70",
+        "dt_nascimento": "1999-02-02"
+    },
+    "contato": {
+        "email": "benjamim35@example.org",
+        "tel": "+55 (031) 0587-7790"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

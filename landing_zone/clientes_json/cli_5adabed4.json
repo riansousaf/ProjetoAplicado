@@ -1,0 +1,16 @@
+{
+    "id_cliente": "5adabed4-6a74-44fb-9c16-a63ae3c2cd62",
+    "cadastro": {
+        "nome": "Sr. João Lucas Dias",
+        "cpf": "247.915.086-02",
+        "dt_nascimento": "2007-08-11"
+    },
+    "contato": {
+        "email": "gustavo-henrique42@example.net",
+        "tel": "21 2969-8394"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+    }
+}

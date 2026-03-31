@@ -1,0 +1,16 @@
+{
+    "id_cliente": "5c29f78b-07a7-4feb-a513-0bd12a15f493",
+    "cadastro": {
+        "nome": "Lara Vieira",
+        "cpf": "324.976.581-37",
+        "dt_nascimento": "1996-05-13"
+    },
+    "contato": {
+        "email": "bnogueira@example.com",
+        "tel": "+55 81 2005 4667"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "PR"
+    }
+}

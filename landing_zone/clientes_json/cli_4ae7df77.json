@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4ae7df77-009c-4ccc-a97f-4cc9911c9e0a",
+    "cadastro": {
+        "nome": "Luara Lopes",
+        "cpf": "176.432.598-28",
+        "dt_nascimento": "1959-02-21"
+    },
+    "contato": {
+        "email": "lfernandes@example.org",
+        "tel": "(031) 5257-3823"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

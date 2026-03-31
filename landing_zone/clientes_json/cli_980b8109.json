@@ -1,0 +1,16 @@
+{
+    "id_cliente": "980b8109-33ee-4e19-9b1d-106679101286",
+    "cadastro": {
+        "nome": "Esther Cardoso",
+        "cpf": "865.903.721-95",
+        "dt_nascimento": "1964-05-31"
+    },
+    "contato": {
+        "email": "aduarte@example.net",
+        "tel": "+55 (084) 6619 7826"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RS"
+    }
+}

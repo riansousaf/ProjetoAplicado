@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a2409bea-d979-49c2-b2d9-3edd383c28d7",
+    "cadastro": {
+        "nome": "Marcelo Martins",
+        "cpf": "165.872.493-37",
+        "dt_nascimento": "1981-04-12"
+    },
+    "contato": {
+        "email": "ocirino@example.net",
+        "tel": "(031) 3904-8913"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+    }
+}

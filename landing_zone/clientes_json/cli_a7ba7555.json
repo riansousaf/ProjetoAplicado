@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a7ba7555-e589-4af9-b819-01c9d57fac9c",
+    "cadastro": {
+        "nome": "Maria Clara Nascimento",
+        "cpf": "897.132.064-87",
+        "dt_nascimento": "1982-11-23"
+    },
+    "contato": {
+        "email": "tbrito@example.com",
+        "tel": "+55 (031) 9691-5097"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "PR"
+    }
+}

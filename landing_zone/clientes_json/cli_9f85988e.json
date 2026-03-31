@@ -1,0 +1,16 @@
+{
+    "id_cliente": "9f85988e-d92f-4bb7-a2f8-c27e40e491ca",
+    "cadastro": {
+        "nome": "Igor Dias",
+        "cpf": "540.869.371-66",
+        "dt_nascimento": "2007-09-26"
+    },
+    "contato": {
+        "email": "bernardo09@example.com",
+        "tel": "+55 (061) 3212-3185"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RJ"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e63b7063-fc75-4278-b165-0b6e4d9aeedc",
+    "cadastro": {
+        "nome": "Maria Julia Porto",
+        "cpf": "853.091.726-02",
+        "dt_nascimento": "1978-04-10"
+    },
+    "contato": {
+        "email": "vpeixoto@example.com",
+        "tel": "0500 753 6338"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "MG"
+    }
+}

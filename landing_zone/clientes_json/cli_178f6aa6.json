@@ -1,0 +1,16 @@
+{
+    "id_cliente": "178f6aa6-b57f-4ef5-8502-76a729a07035",
+    "cadastro": {
+        "nome": "Cauã Ribeiro",
+        "cpf": "579.348.120-60",
+        "dt_nascimento": "1979-11-11"
+    },
+    "contato": {
+        "email": "garciamariah@example.com",
+        "tel": "41 2883-6661"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RJ"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1b0365fb-fe16-48d7-8ba5-fb92282c8a7d",
+    "cadastro": {
+        "nome": "Pietro Leão",
+        "cpf": "652.743.810-90",
+        "dt_nascimento": "2003-12-16"
+    },
+    "contato": {
+        "email": "milena09@example.net",
+        "tel": "+55 (081) 5456-0612"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "SP"
+    }
+}

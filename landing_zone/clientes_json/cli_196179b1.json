@@ -1,0 +1,16 @@
+{
+    "id_cliente": "196179b1-38fb-498a-ba30-0b3d580a3f84",
+    "cadastro": {
+        "nome": "Aurora Araújo",
+        "cpf": "023.581.964-60",
+        "dt_nascimento": "1975-06-04"
+    },
+    "contato": {
+        "email": "brunoda-conceicao@example.org",
+        "tel": "+55 41 9929-1338"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "BA"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "07d157f2-8e21-4fc8-9d93-23293a713775",
+    "cadastro": {
+        "nome": "Sr. Benjamin Moreira",
+        "cpf": "354.912.687-55",
+        "dt_nascimento": "1980-01-20"
+    },
+    "contato": {
+        "email": "fmarques@example.net",
+        "tel": "+55 81 1901 7464"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "PR"
+    }
+}

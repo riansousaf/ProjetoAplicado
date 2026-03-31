@@ -1,0 +1,16 @@
+{
+    "id_cliente": "fd5dee27-69a6-41bf-a47e-8caf8ffa2d5b",
+    "cadastro": {
+        "nome": "Manuela Duarte",
+        "cpf": "471.289.560-85",
+        "dt_nascimento": "1965-08-28"
+    },
+    "contato": {
+        "email": "pachecoana-julia@example.com",
+        "tel": "(081) 1272 3397"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "ab955fd0-91c4-4b7f-bc10-bf408fe8788a",
+    "cadastro": {
+        "nome": "Srta. Alícia Pacheco",
+        "cpf": "267.104.398-87",
+        "dt_nascimento": "2005-09-30"
+    },
+    "contato": {
+        "email": "agatha13@example.org",
+        "tel": "(081) 1999-2129"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "BA"
+    }
+}

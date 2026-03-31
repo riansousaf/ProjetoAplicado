@@ -1,0 +1,16 @@
+{
+    "id_cliente": "6d1f6a83-654c-4e0b-b718-eaceff093ce3",
+    "cadastro": {
+        "nome": "Mariah da Conceição",
+        "cpf": "184.739.652-64",
+        "dt_nascimento": "2004-03-30"
+    },
+    "contato": {
+        "email": "ana-sophiarodrigues@example.com",
+        "tel": "+55 (041) 6699 6215"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+    }
+}

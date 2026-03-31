@@ -1,0 +1,16 @@
+{
+    "id_cliente": "197a632c-d714-4a71-8cc2-8b21a48899dc",
+    "cadastro": {
+        "nome": "Dr. Vinicius Sousa",
+        "cpf": "536.248.179-73",
+        "dt_nascimento": "1971-07-20"
+    },
+    "contato": {
+        "email": "ayllarezende@example.com",
+        "tel": "0900-253-1120"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

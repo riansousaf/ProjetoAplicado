@@ -1,0 +1,16 @@
+{
+    "id_cliente": "688b1df0-ea04-45b7-8c85-3a73da16b911",
+    "cadastro": {
+        "nome": "Luiz Felipe da Costa",
+        "cpf": "197.546.208-49",
+        "dt_nascimento": "1959-07-14"
+    },
+    "contato": {
+        "email": "juancorreia@example.org",
+        "tel": "(061) 2268 5479"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+    }
+}

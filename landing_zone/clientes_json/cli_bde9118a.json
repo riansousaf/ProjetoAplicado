@@ -1,0 +1,16 @@
+{
+    "id_cliente": "bde9118a-9e0a-4878-9eb8-2a50a670f483",
+    "cadastro": {
+        "nome": "Mariah Fonseca",
+        "cpf": "834.127.596-19",
+        "dt_nascimento": "1978-02-21"
+    },
+    "contato": {
+        "email": "marcelo67@example.org",
+        "tel": "31 8148 7957"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RS"
+    }
+}

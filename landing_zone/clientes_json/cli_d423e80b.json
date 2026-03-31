@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d423e80b-a3fb-4469-bd2b-3e371745b207",
+    "cadastro": {
+        "nome": "Natália Carvalho",
+        "cpf": "751.840.639-00",
+        "dt_nascimento": "1958-04-09"
+    },
+    "contato": {
+        "email": "silvagabrielly@example.net",
+        "tel": "+55 (011) 3663 0022"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "0818bd2e-717a-4757-96e8-b35de739aa17",
+    "cadastro": {
+        "nome": "Ester Borges",
+        "cpf": "930.472.568-29",
+        "dt_nascimento": "1967-07-03"
+    },
+    "contato": {
+        "email": "da-costajulia@example.com",
+        "tel": "0500 127 5685"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RJ"
+    }
+}

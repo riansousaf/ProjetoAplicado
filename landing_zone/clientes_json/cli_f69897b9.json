@@ -1,0 +1,16 @@
+{
+    "id_cliente": "f69897b9-d8e4-47ca-ab75-8e58694f6cd4",
+    "cadastro": {
+        "nome": "Sra. Ayla Aragão",
+        "cpf": "794.123.506-43",
+        "dt_nascimento": "1958-03-08"
+    },
+    "contato": {
+        "email": "yporto@example.net",
+        "tel": "(041) 4839-9589"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "RJ"
+    }
+}

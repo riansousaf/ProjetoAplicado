@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4d2edb91-f7a9-443e-b4a7-588cee0b52d7",
+    "cadastro": {
+        "nome": "Dr. Gael Azevedo",
+        "cpf": "305.429.167-70",
+        "dt_nascimento": "2000-12-09"
+    },
+    "contato": {
+        "email": "imoraes@example.com",
+        "tel": "(061) 2768 3259"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RJ"
+    }
+}

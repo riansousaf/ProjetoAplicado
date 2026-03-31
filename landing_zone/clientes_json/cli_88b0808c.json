@@ -1,0 +1,16 @@
+{
+    "id_cliente": "88b0808c-a3d3-4cf5-bbd4-97959df6ce88",
+    "cadastro": {
+        "nome": "Natália Martins",
+        "cpf": "069.425.718-49",
+        "dt_nascimento": "2002-11-04"
+    },
+    "contato": {
+        "email": "ksales@example.org",
+        "tel": "+55 11 9074 3052"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "PR"
+    }
+}

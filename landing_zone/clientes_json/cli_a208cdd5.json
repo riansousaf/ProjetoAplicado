@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a208cdd5-86cc-4712-8194-3fbeb2c7b8a4",
+    "cadastro": {
+        "nome": "Daniel Sá",
+        "cpf": "851.647.092-01",
+        "dt_nascimento": "1969-08-10"
+    },
+    "contato": {
+        "email": "vribeiro@example.net",
+        "tel": "(071) 9481 9653"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "SP"
+    }
+}

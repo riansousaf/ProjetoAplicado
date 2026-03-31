@@ -1,0 +1,16 @@
+{
+    "id_cliente": "34194398-a565-4580-a7d6-4496e289e309",
+    "cadastro": {
+        "nome": "Vinicius Peixoto",
+        "cpf": "126.798.453-82",
+        "dt_nascimento": "2005-02-18"
+    },
+    "contato": {
+        "email": "diasdavi-lucas@example.net",
+        "tel": "84 9211 0831"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "SP"
+    }
+}

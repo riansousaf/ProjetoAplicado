@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4b6e637f-f572-43f9-a649-fa423dc64470",
+    "cadastro": {
+        "nome": "Maria Isis Gomes",
+        "cpf": "219.783.546-73",
+        "dt_nascimento": "2007-04-17"
+    },
+    "contato": {
+        "email": "mourabianca@example.com",
+        "tel": "(061) 1342 2536"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "BA"
+    }
+}

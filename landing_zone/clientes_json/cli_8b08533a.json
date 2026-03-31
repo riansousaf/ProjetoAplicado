@@ -1,0 +1,16 @@
+{
+    "id_cliente": "8b08533a-e5f9-483e-8f21-59042b2a02d7",
+    "cadastro": {
+        "nome": "Maria Flor Lopes",
+        "cpf": "148.703.695-75",
+        "dt_nascimento": "1988-01-31"
+    },
+    "contato": {
+        "email": "bernardo70@example.net",
+        "tel": "51 1502 7251"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "BA"
+    }
+}

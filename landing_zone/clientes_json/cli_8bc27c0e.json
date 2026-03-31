@@ -1,0 +1,16 @@
+{
+    "id_cliente": "8bc27c0e-3d9c-4d4b-a36f-f4a2171a8ab2",
+    "cadastro": {
+        "nome": "Luan Aragão",
+        "cpf": "192.048.357-88",
+        "dt_nascimento": "1957-08-20"
+    },
+    "contato": {
+        "email": "rafaela38@example.net",
+        "tel": "+55 (031) 9153 6451"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "SP"
+    }
+}

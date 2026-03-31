@@ -1,0 +1,16 @@
+{
+    "id_cliente": "7783f1ee-cc8e-479f-9127-eac239c182ff",
+    "cadastro": {
+        "nome": "Ísis da Conceição",
+        "cpf": "724.581.036-26",
+        "dt_nascimento": "1998-02-22"
+    },
+    "contato": {
+        "email": "dfreitas@example.org",
+        "tel": "+55 61 7082 3238"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "RJ"
+    }
+}

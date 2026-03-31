@@ -1,0 +1,16 @@
+{
+    "id_cliente": "dd6849bc-b3c2-402e-879b-03695baf83c4",
+    "cadastro": {
+        "nome": "Oliver Cassiano",
+        "cpf": "296.537.410-80",
+        "dt_nascimento": "2006-04-21"
+    },
+    "contato": {
+        "email": "pedro-lucas93@example.org",
+        "tel": "(031) 9692 5122"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "RJ"
+    }
+}

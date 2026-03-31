@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d42c20eb-a55b-46c6-807e-7a0e9b97500b",
+    "cadastro": {
+        "nome": "Emanuella Rodrigues",
+        "cpf": "659.487.012-20",
+        "dt_nascimento": "1979-01-12"
+    },
+    "contato": {
+        "email": "lpires@example.org",
+        "tel": "21 8046 2256"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "SP"
+    }
+}

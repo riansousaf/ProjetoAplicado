@@ -1,0 +1,16 @@
+{
+    "id_cliente": "133e1831-0ca3-420c-b518-678aeadada76",
+    "cadastro": {
+        "nome": "Maria Flor Rodrigues",
+        "cpf": "243.165.798-19",
+        "dt_nascimento": "1982-09-06"
+    },
+    "contato": {
+        "email": "josueoliveira@example.org",
+        "tel": "(011) 0501 0343"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "PR"
+    }
+}

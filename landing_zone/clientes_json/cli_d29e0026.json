@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d29e0026-358d-403a-962a-feea8d30ac0b",
+    "cadastro": {
+        "nome": "Gael Henrique Farias",
+        "cpf": "950.874.631-93",
+        "dt_nascimento": "1962-06-12"
+    },
+    "contato": {
+        "email": "mborges@example.net",
+        "tel": "+55 (031) 4102-3352"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

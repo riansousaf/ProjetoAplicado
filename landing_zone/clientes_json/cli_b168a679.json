@@ -1,0 +1,16 @@
+{
+    "id_cliente": "b168a679-5788-4923-bf8d-bd5c0def8ae9",
+    "cadastro": {
+        "nome": "Kaique Albuquerque",
+        "cpf": "627.038.491-50",
+        "dt_nascimento": "1959-02-10"
+    },
+    "contato": {
+        "email": "theodoro55@example.net",
+        "tel": "(031) 2349 4992"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "PR"
+    }
+}

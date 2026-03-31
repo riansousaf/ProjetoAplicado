@@ -1,0 +1,16 @@
+{
+    "id_cliente": "5d9f292c-aaa9-40ef-8bfe-73ec33631a7b",
+    "cadastro": {
+        "nome": "Ana Carolina Abreu",
+        "cpf": "936.185.740-10",
+        "dt_nascimento": "1972-06-07"
+    },
+    "contato": {
+        "email": "guerragabriela@example.org",
+        "tel": "+55 81 5687 1461"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "SP"
+    }
+}

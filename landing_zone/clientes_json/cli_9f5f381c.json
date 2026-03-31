@@ -1,0 +1,16 @@
+{
+    "id_cliente": "9f5f381c-940e-4070-9d80-22ce1c0b6ad3",
+    "cadastro": {
+        "nome": "Raquel Silva",
+        "cpf": "946.735.021-16",
+        "dt_nascimento": "1967-11-08"
+    },
+    "contato": {
+        "email": "salescatarina@example.com",
+        "tel": "+55 (061) 5591 3915"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "MG"
+    }
+}

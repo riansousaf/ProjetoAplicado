@@ -1,0 +1,16 @@
+{
+    "id_cliente": "475f6dc0-1c10-4eb9-9ca8-d3b0f24b88e1",
+    "cadastro": {
+        "nome": "Marina Garcia",
+        "cpf": "815.469.023-33",
+        "dt_nascimento": "1989-11-22"
+    },
+    "contato": {
+        "email": "laviniamoraes@example.com",
+        "tel": "31 4915-6555"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RS"
+    }
+}

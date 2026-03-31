@@ -1,0 +1,16 @@
+{
+    "id_cliente": "90072f81-5b8c-458b-b075-d66b652aee35",
+    "cadastro": {
+        "nome": "Ana Vitória da Rocha",
+        "cpf": "134.768.095-01",
+        "dt_nascimento": "1957-03-15"
+    },
+    "contato": {
+        "email": "melokamilly@example.com",
+        "tel": "41 8961-2432"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

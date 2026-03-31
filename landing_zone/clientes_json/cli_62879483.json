@@ -1,0 +1,16 @@
+{
+    "id_cliente": "62879483-5957-42c9-af1d-25995262e17a",
+    "cadastro": {
+        "nome": "Srta. Emanuelly Correia",
+        "cpf": "170.428.635-26",
+        "dt_nascimento": "1967-11-02"
+    },
+    "contato": {
+        "email": "vasconcelosasafe@example.com",
+        "tel": "+55 31 0778-6684"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "BA"
+    }
+}

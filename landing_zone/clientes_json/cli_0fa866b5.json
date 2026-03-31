@@ -1,0 +1,16 @@
+{
+    "id_cliente": "0fa866b5-b172-4d4f-8960-1d149de63187",
+    "cadastro": {
+        "nome": "Daniel Moura",
+        "cpf": "146.852.093-89",
+        "dt_nascimento": "1996-09-28"
+    },
+    "contato": {
+        "email": "pedropereira@example.org",
+        "tel": "(021) 9996-4992"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "BA"
+    }
+}

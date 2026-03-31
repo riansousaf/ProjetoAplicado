@@ -1,0 +1,16 @@
+{
+    "id_cliente": "3df77611-6597-47b4-ba03-fa8a8a5568db",
+    "cadastro": {
+        "nome": "Isaac Teixeira",
+        "cpf": "716.502.839-03",
+        "dt_nascimento": "2005-05-28"
+    },
+    "contato": {
+        "email": "bruna64@example.net",
+        "tel": "61 2654-3217"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "PR"
+    }
+}

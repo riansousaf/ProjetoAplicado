@@ -1,0 +1,16 @@
+{
+    "id_cliente": "46ee7d33-4a14-4bc4-9a02-a77a6cecbbaa",
+    "cadastro": {
+        "nome": "Luara Pereira",
+        "cpf": "754.136.908-00",
+        "dt_nascimento": "1972-12-03"
+    },
+    "contato": {
+        "email": "noahsilva@example.com",
+        "tel": "+55 71 7590 0264"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "PR"
+    }
+}

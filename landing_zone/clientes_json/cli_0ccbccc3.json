@@ -1,0 +1,16 @@
+{
+    "id_cliente": "0ccbccc3-14a5-4cde-ba7a-3e6cb6c8a66e",
+    "cadastro": {
+        "nome": "Mariane Cirino",
+        "cpf": "276.538.941-19",
+        "dt_nascimento": "1985-05-05"
+    },
+    "contato": {
+        "email": "salesthomas@example.org",
+        "tel": "(041) 1544 1937"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RJ"
+    }
+}

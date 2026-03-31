@@ -1,0 +1,16 @@
+{
+    "id_cliente": "59d35dfe-2c45-410f-acf3-fb6420331def",
+    "cadastro": {
+        "nome": "Pedro Novaes",
+        "cpf": "985.643.702-47",
+        "dt_nascimento": "1958-03-04"
+    },
+    "contato": {
+        "email": "maria-florramos@example.com",
+        "tel": "(071) 0584-4152"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

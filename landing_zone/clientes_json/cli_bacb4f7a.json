@@ -1,0 +1,16 @@
+{
+    "id_cliente": "bacb4f7a-7e71-4f4f-bfac-d3b5684e06e4",
+    "cadastro": {
+        "nome": "Brenda Cunha",
+        "cpf": "104.923.865-60",
+        "dt_nascimento": "1955-04-14"
+    },
+    "contato": {
+        "email": "lorena59@example.org",
+        "tel": "+55 31 0703-0118"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "SP"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e42abfc0-336f-4580-9654-5beff89de752",
+    "cadastro": {
+        "nome": "Isabella Aparecida",
+        "cpf": "127.035.946-07",
+        "dt_nascimento": "1978-05-14"
+    },
+    "contato": {
+        "email": "joao-pedro78@example.com",
+        "tel": "0900 467 8802"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "MG"
+    }
+}

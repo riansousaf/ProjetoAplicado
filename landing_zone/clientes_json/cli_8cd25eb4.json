@@ -1,0 +1,16 @@
+{
+    "id_cliente": "8cd25eb4-3215-4eb1-9b6d-ef3dcfb8cf28",
+    "cadastro": {
+        "nome": "Bernardo Lima",
+        "cpf": "052.198.467-01",
+        "dt_nascimento": "1979-10-03"
+    },
+    "contato": {
+        "email": "fernandafogaca@example.net",
+        "tel": "(031) 0590-1969"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "SP"
+    }
+}

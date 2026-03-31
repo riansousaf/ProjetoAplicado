@@ -1,0 +1,16 @@
+{
+    "id_cliente": "450de687-ba63-4668-9b63-cc30431a32e0",
+    "cadastro": {
+        "nome": "Ana Vitória Aragão",
+        "cpf": "523.819.706-30",
+        "dt_nascimento": "1992-10-18"
+    },
+    "contato": {
+        "email": "da-luzjuliana@example.net",
+        "tel": "+55 71 1911-6287"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

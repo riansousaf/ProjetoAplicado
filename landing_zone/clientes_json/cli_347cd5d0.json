@@ -1,0 +1,16 @@
+{
+    "id_cliente": "347cd5d0-edb9-4386-a03e-07d1bb14a0e7",
+    "cadastro": {
+        "nome": "Valentim Barros",
+        "cpf": "563.209.174-07",
+        "dt_nascimento": "1987-05-01"
+    },
+    "contato": {
+        "email": "scassiano@example.org",
+        "tel": "41 4561-6043"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "BA"
+    }
+}

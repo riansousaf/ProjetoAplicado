@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d2346ef8-25eb-4553-aad0-df61da960710",
+    "cadastro": {
+        "nome": "Anthony Sousa",
+        "cpf": "574.139.086-20",
+        "dt_nascimento": "2008-01-12"
+    },
+    "contato": {
+        "email": "hellena04@example.net",
+        "tel": "(021) 8697-5458"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "SP"
+    }
+}

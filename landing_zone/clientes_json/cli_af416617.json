@@ -1,0 +1,16 @@
+{
+    "id_cliente": "af416617-6faf-49be-9e11-b2c77124e43a",
+    "cadastro": {
+        "nome": "Aurora Caldeira",
+        "cpf": "592.364.871-73",
+        "dt_nascimento": "1974-03-24"
+    },
+    "contato": {
+        "email": "hcarvalho@example.org",
+        "tel": "(011) 7771-8416"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "SP"
+    }
+}

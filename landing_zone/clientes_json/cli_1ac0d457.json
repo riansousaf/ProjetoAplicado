@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1ac0d457-1097-4043-874c-b57642bc8944",
+    "cadastro": {
+        "nome": "Vicente Gomes",
+        "cpf": "241.653.709-16",
+        "dt_nascimento": "2007-07-13"
+    },
+    "contato": {
+        "email": "lucas-gabrielda-paz@example.com",
+        "tel": "(061) 7994-3044"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "BA"
+    }
+}

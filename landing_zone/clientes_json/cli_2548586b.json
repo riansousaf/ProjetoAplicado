@@ -1,0 +1,16 @@
+{
+    "id_cliente": "2548586b-eb67-4b9c-8ad0-05a1987f3c11",
+    "cadastro": {
+        "nome": "Dante Câmara",
+        "cpf": "245.687.019-02",
+        "dt_nascimento": "1980-04-22"
+    },
+    "contato": {
+        "email": "vitoria66@example.org",
+        "tel": "+55 (041) 9388 4251"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

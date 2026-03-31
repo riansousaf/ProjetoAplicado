@@ -1,0 +1,16 @@
+{
+    "id_cliente": "0ea0e27e-ecfd-41e4-9809-40515c4e679a",
+    "cadastro": {
+        "nome": "Maria Vitória Vasconcelos",
+        "cpf": "127.506.384-53",
+        "dt_nascimento": "1972-08-05"
+    },
+    "contato": {
+        "email": "souzaolivia@example.com",
+        "tel": "(011) 0392 6804"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RJ"
+    }
+}

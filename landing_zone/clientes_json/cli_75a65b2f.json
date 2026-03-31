@@ -1,0 +1,16 @@
+{
+    "id_cliente": "75a65b2f-3028-4018-9ffc-0dfd720aa201",
+    "cadastro": {
+        "nome": "Sra. Clara da Cunha",
+        "cpf": "361.428.570-71",
+        "dt_nascimento": "2007-10-12"
+    },
+    "contato": {
+        "email": "bpastor@example.net",
+        "tel": "0900-516-3284"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "BA"
+    }
+}

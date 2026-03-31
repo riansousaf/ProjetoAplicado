@@ -1,0 +1,16 @@
+{
+    "id_cliente": "21707af7-7cb7-443a-93c3-037113b41afc",
+    "cadastro": {
+        "nome": "Dra. Ana Beatriz Dias",
+        "cpf": "092.135.678-12",
+        "dt_nascimento": "1998-01-20"
+    },
+    "contato": {
+        "email": "omendonca@example.com",
+        "tel": "+55 (051) 0191 7558"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "RS"
+    }
+}

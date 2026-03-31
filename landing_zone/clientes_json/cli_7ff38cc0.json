@@ -1,0 +1,16 @@
+{
+    "id_cliente": "7ff38cc0-2212-441c-a175-a8e3c23c0083",
+    "cadastro": {
+        "nome": "Vitória Pastor",
+        "cpf": "786.142.953-91",
+        "dt_nascimento": "1981-02-07"
+    },
+    "contato": {
+        "email": "pbarbosa@example.net",
+        "tel": "(041) 0106-6991"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "PR"
+    }
+}

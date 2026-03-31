@@ -1,0 +1,16 @@
+{
+    "id_cliente": "90f6a8e6-1749-4f73-9fa1-bfc882dd0345",
+    "cadastro": {
+        "nome": "Sr. Arthur Miguel Cavalcante",
+        "cpf": "613.750.428-07",
+        "dt_nascimento": "1980-12-23"
+    },
+    "contato": {
+        "email": "raelpacheco@example.net",
+        "tel": "11 4821-7803"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "RS"
+    }
+}

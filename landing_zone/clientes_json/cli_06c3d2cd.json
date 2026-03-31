@@ -1,0 +1,16 @@
+{
+    "id_cliente": "06c3d2cd-897b-4f11-9e8c-b2ea004ad235",
+    "cadastro": {
+        "nome": "João Guilherme Nunes",
+        "cpf": "069.437.185-84",
+        "dt_nascimento": "1986-02-22"
+    },
+    "contato": {
+        "email": "melocecilia@example.org",
+        "tel": "0800-111-3547"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "MG"
+    }
+}

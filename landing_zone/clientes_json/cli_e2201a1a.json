@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e2201a1a-7b75-4d10-89a2-c249e4558fdf",
+    "cadastro": {
+        "nome": "Alexandre Almeida",
+        "cpf": "592.083.764-00",
+        "dt_nascimento": "1998-09-03"
+    },
+    "contato": {
+        "email": "costaheloisa@example.net",
+        "tel": "(011) 5758 3579"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "PR"
+    }
+}

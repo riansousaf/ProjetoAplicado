@@ -1,0 +1,16 @@
+{
+    "id_cliente": "9a26c02a-7461-4b10-8a47-a861adffbd1f",
+    "cadastro": {
+        "nome": "Dr. Cauê Porto",
+        "cpf": "361.925.870-86",
+        "dt_nascimento": "2005-03-21"
+    },
+    "contato": {
+        "email": "aylacorreia@example.org",
+        "tel": "+55 (051) 1673 2674"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "BA"
+    }
+}

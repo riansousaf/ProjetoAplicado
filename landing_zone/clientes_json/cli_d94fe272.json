@@ -1,0 +1,16 @@
+{
+    "id_cliente": "d94fe272-9d73-42c8-bf4f-e38fc057ba3e",
+    "cadastro": {
+        "nome": "Yuri Monteiro",
+        "cpf": "109.638.725-59",
+        "dt_nascimento": "1958-09-08"
+    },
+    "contato": {
+        "email": "xalbuquerque@example.org",
+        "tel": "+55 (084) 8992-9657"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "PR"
+    }
+}

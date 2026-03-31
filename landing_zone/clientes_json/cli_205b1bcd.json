@@ -1,0 +1,16 @@
+{
+    "id_cliente": "205b1bcd-b324-4a28-bda4-7ec52aff8e35",
+    "cadastro": {
+        "nome": "Valentina Garcia",
+        "cpf": "378.150.294-50",
+        "dt_nascimento": "1995-07-19"
+    },
+    "contato": {
+        "email": "da-matamarina@example.com",
+        "tel": "+55 (011) 0982 9784"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

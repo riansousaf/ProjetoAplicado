@@ -1,0 +1,16 @@
+{
+    "id_cliente": "368bf3bc-c85c-4e4e-a4e5-7ae52c063b73",
+    "cadastro": {
+        "nome": "Dr. Rael Abreu",
+        "cpf": "327.584.091-60",
+        "dt_nascimento": "1973-03-22"
+    },
+    "contato": {
+        "email": "brunomoreira@example.com",
+        "tel": "+55 21 5360 9656"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

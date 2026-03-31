@@ -1,0 +1,16 @@
+{
+    "id_cliente": "ad6486e4-9449-40b1-b9a0-e3049503fb33",
+    "cadastro": {
+        "nome": "Zoe Dias",
+        "cpf": "856.429.031-60",
+        "dt_nascimento": "1995-06-09"
+    },
+    "contato": {
+        "email": "calebe79@example.net",
+        "tel": "+55 71 6047-9833"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

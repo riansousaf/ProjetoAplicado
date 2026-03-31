@@ -1,0 +1,16 @@
+{
+    "id_cliente": "64785e32-7848-4e68-8220-996ae182320e",
+    "cadastro": {
+        "nome": "Ana Julia Peixoto",
+        "cpf": "287.301.469-50",
+        "dt_nascimento": "1977-01-12"
+    },
+    "contato": {
+        "email": "samuelnunes@example.org",
+        "tel": "+55 (061) 3327 4037"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "BA"
+    }
+}

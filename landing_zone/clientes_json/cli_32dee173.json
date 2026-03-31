@@ -1,0 +1,16 @@
+{
+    "id_cliente": "32dee173-f928-4973-ba72-932dcc187169",
+    "cadastro": {
+        "nome": "Daniel Nogueira",
+        "cpf": "081.637.942-40",
+        "dt_nascimento": "2005-02-14"
+    },
+    "contato": {
+        "email": "ncasa-grande@example.com",
+        "tel": "31 8076 0747"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "MG"
+    }
+}

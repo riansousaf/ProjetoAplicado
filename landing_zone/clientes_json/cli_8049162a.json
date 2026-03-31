@@ -1,0 +1,16 @@
+{
+    "id_cliente": "8049162a-8583-487d-b44a-bfe0bd684bd2",
+    "cadastro": {
+        "nome": "Dr. Luiz Gustavo Costa",
+        "cpf": "186.275.390-30",
+        "dt_nascimento": "1986-05-09"
+    },
+    "contato": {
+        "email": "aparecidadavi-miguel@example.org",
+        "tel": "11 1698 6422"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "BA"
+    }
+}

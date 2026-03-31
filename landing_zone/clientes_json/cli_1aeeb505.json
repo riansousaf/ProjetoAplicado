@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1aeeb505-e131-4ec3-8b9a-722456d5c193",
+    "cadastro": {
+        "nome": "Anthony Gabriel da Rosa",
+        "cpf": "495.602.837-74",
+        "dt_nascimento": "1957-05-17"
+    },
+    "contato": {
+        "email": "beniciomonteiro@example.net",
+        "tel": "61 3403-3533"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "19c915ad-dc92-4bc8-a36a-33742230eb09",
+    "cadastro": {
+        "nome": "Natália Peixoto",
+        "cpf": "371.920.485-50",
+        "dt_nascimento": "1975-05-17"
+    },
+    "contato": {
+        "email": "cassianojosue@example.org",
+        "tel": "(011) 1507-2911"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RS"
+    }
+}

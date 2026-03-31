@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1c914b5d-3612-4a39-997f-b2cc3831888c",
+    "cadastro": {
+        "nome": "Antony da Mota",
+        "cpf": "628.391.470-50",
+        "dt_nascimento": "2001-06-25"
+    },
+    "contato": {
+        "email": "beatriz38@example.org",
+        "tel": "(071) 6121 5274"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

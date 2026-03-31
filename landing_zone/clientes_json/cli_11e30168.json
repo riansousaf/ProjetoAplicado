@@ -1,0 +1,16 @@
+{
+    "id_cliente": "11e30168-67b1-4ac0-82f4-7ea9792c628c",
+    "cadastro": {
+        "nome": "Maria Sá",
+        "cpf": "603.817.492-31",
+        "dt_nascimento": "1971-01-25"
+    },
+    "contato": {
+        "email": "cunhamariah@example.com",
+        "tel": "+55 84 9148 6800"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

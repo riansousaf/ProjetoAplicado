@@ -1,0 +1,16 @@
+{
+    "id_cliente": "cc039cdc-d136-4bf5-9981-ae30bca25e27",
+    "cadastro": {
+        "nome": "Sra. Clara Souza",
+        "cpf": "082.916.374-31",
+        "dt_nascimento": "1971-01-22"
+    },
+    "contato": {
+        "email": "fviana@example.org",
+        "tel": "+55 81 7725 7401"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "BA"
+    }
+}

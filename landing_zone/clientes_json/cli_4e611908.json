@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4e611908-71ab-44bc-a71c-23a1e0a23a02",
+    "cadastro": {
+        "nome": "Maria Júlia Oliveira",
+        "cpf": "203.648.197-31",
+        "dt_nascimento": "1996-05-05"
+    },
+    "contato": {
+        "email": "goncalvesgael@example.com",
+        "tel": "(041) 9847-3754"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "SP"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "2ac9c7a6-959e-49b6-ab2f-77e0e27b6278",
+    "cadastro": {
+        "nome": "Dr. Benício Fernandes",
+        "cpf": "457.962.310-06",
+        "dt_nascimento": "1962-11-17"
+    },
+    "contato": {
+        "email": "da-matarael@example.com",
+        "tel": "+55 (031) 5449 5486"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "BA"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "554c693b-19df-4893-883d-4050241f5fa7",
+    "cadastro": {
+        "nome": "Davi Lucca Castro",
+        "cpf": "602.173.894-22",
+        "dt_nascimento": "2007-04-23"
+    },
+    "contato": {
+        "email": "marina33@example.org",
+        "tel": "11 7871-7426"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "BA"
+    }
+}

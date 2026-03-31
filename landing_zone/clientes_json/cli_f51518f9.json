@@ -1,0 +1,16 @@
+{
+    "id_cliente": "f51518f9-eb85-43b1-be2c-6c77ff070695",
+    "cadastro": {
+        "nome": "Vinícius Camargo",
+        "cpf": "974.621.850-67",
+        "dt_nascimento": "1994-01-06"
+    },
+    "contato": {
+        "email": "costelamaysa@example.com",
+        "tel": "+55 31 5388-8850"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+    }
+}

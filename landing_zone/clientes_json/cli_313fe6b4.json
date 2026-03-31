@@ -1,0 +1,16 @@
+{
+    "id_cliente": "313fe6b4-3d99-42c7-a646-7d502d4a3047",
+    "cadastro": {
+        "nome": "Srta. Marcela Borges",
+        "cpf": "956.371.248-09",
+        "dt_nascimento": "1966-09-27"
+    },
+    "contato": {
+        "email": "evelyn51@example.org",
+        "tel": "21 7196-8781"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

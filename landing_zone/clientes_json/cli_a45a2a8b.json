@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a45a2a8b-5d57-4062-8164-b06424c7e3f8",
+    "cadastro": {
+        "nome": "Melissa Brito",
+        "cpf": "850.631.749-57",
+        "dt_nascimento": "2004-05-12"
+    },
+    "contato": {
+        "email": "mathias00@example.com",
+        "tel": "0800-211-2499"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

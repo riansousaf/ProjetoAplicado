@@ -1,0 +1,16 @@
+{
+    "id_cliente": "dd6dcb17-523b-40f5-97ac-a2941317daac",
+    "cadastro": {
+        "nome": "Laura Araújo",
+        "cpf": "169.234.870-13",
+        "dt_nascimento": "1985-06-14"
+    },
+    "contato": {
+        "email": "lucas04@example.org",
+        "tel": "51 8058 6379"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "BA"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "8fb363a7-0cc3-4e29-a9d2-c3a69f439294",
+    "cadastro": {
+        "nome": "Gael Carvalho",
+        "cpf": "639.701.428-22",
+        "dt_nascimento": "1992-01-25"
+    },
+    "contato": {
+        "email": "maria-fernandapacheco@example.org",
+        "tel": "61 4428-0203"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RS"
+    }
+}

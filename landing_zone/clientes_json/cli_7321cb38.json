@@ -1,0 +1,16 @@
+{
+    "id_cliente": "7321cb38-75c9-4972-bce3-b07fc48ee823",
+    "cadastro": {
+        "nome": "Dra. Ísis Rezende",
+        "cpf": "785.094.162-49",
+        "dt_nascimento": "1988-05-24"
+    },
+    "contato": {
+        "email": "ravicostela@example.net",
+        "tel": "+55 31 8542 5198"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+    }
+}

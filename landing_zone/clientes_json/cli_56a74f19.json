@@ -1,0 +1,16 @@
+{
+    "id_cliente": "56a74f19-87e7-4212-9dd1-c5cf79490cac",
+    "cadastro": {
+        "nome": "Elisa Machado",
+        "cpf": "312.980.647-40",
+        "dt_nascimento": "1982-11-15"
+    },
+    "contato": {
+        "email": "beatriz52@example.net",
+        "tel": "+55 21 3248 8611"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "RJ"
+    }
+}

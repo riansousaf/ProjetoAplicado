@@ -1,0 +1,16 @@
+{
+    "id_cliente": "b45ce784-61e1-48cc-8545-434f22767ea5",
+    "cadastro": {
+        "nome": "Lara Pereira",
+        "cpf": "956.814.023-98",
+        "dt_nascimento": "1990-05-14"
+    },
+    "contato": {
+        "email": "juan67@example.net",
+        "tel": "+55 61 1892 6740"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "BA"
+    }
+}

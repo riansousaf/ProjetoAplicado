@@ -1,0 +1,16 @@
+{
+    "id_cliente": "6627869f-2e0a-47c3-a70c-383c17694c0e",
+    "cadastro": {
+        "nome": "Mariane da Cruz",
+        "cpf": "873.054.916-75",
+        "dt_nascimento": "1958-05-30"
+    },
+    "contato": {
+        "email": "sousagael@example.net",
+        "tel": "(041) 2702 0065"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "SP"
+    }
+}

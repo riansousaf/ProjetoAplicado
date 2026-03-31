@@ -1,0 +1,16 @@
+{
+    "id_cliente": "358c43c3-fcb2-4c2e-b666-88d1d7e793fa",
+    "cadastro": {
+        "nome": "Dr. Lucas da Paz",
+        "cpf": "043.129.786-03",
+        "dt_nascimento": "1983-03-21"
+    },
+    "contato": {
+        "email": "garciaaurora@example.net",
+        "tel": "(081) 2603-5547"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

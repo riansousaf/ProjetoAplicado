@@ -1,0 +1,16 @@
+{
+    "id_cliente": "0c4fe8a1-785f-4470-b125-bea4511d8af4",
+    "cadastro": {
+        "nome": "Yan Melo",
+        "cpf": "245.179.386-46",
+        "dt_nascimento": "1965-04-12"
+    },
+    "contato": {
+        "email": "faparecida@example.org",
+        "tel": "(021) 1080-5187"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "PR"
+    }
+}

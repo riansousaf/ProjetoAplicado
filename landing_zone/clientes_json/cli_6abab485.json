@@ -1,0 +1,16 @@
+{
+    "id_cliente": "6abab485-7ce3-46c2-a5cb-07491dfdc873",
+    "cadastro": {
+        "nome": "Maria Alice Leão",
+        "cpf": "431.756.092-52",
+        "dt_nascimento": "1982-02-23"
+    },
+    "contato": {
+        "email": "monteiroana-liz@example.net",
+        "tel": "(071) 2799 9150"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "MG"
+    }
+}

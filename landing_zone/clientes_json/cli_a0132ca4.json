@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a0132ca4-cb43-4c55-86aa-d9c63ee48a74",
+    "cadastro": {
+        "nome": "Mathias Moreira",
+        "cpf": "395.702.418-88",
+        "dt_nascimento": "1975-02-04"
+    },
+    "contato": {
+        "email": "da-motafernanda@example.com",
+        "tel": "0800-955-9791"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1ca4eb1f-9b50-4ea5-978f-5d293865c95c",
+    "cadastro": {
+        "nome": "Sr. Matheus das Neves",
+        "cpf": "109.324.857-23",
+        "dt_nascimento": "2007-06-12"
+    },
+    "contato": {
+        "email": "srios@example.net",
+        "tel": "+55 41 5840-8904"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "SP"
+    }
+}

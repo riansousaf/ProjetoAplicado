@@ -1,0 +1,16 @@
+{
+    "id_cliente": "95244e0f-5ccb-4eef-8c19-1cf5fc2f0dae",
+    "cadastro": {
+        "nome": "Leonardo Ramos",
+        "cpf": "107.652.943-70",
+        "dt_nascimento": "1988-08-17"
+    },
+    "contato": {
+        "email": "fogacaevelyn@example.com",
+        "tel": "+55 81 5282 1217"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

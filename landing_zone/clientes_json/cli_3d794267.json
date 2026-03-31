@@ -1,0 +1,16 @@
+{
+    "id_cliente": "3d794267-206c-47d2-9894-dbd642bc620c",
+    "cadastro": {
+        "nome": "Raquel Cardoso",
+        "cpf": "894.127.603-96",
+        "dt_nascimento": "1985-04-07"
+    },
+    "contato": {
+        "email": "lborges@example.org",
+        "tel": "(071) 2634 1696"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "PR"
+    }
+}

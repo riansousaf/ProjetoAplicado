@@ -1,0 +1,16 @@
+{
+    "id_cliente": "07128d94-6e3a-4623-b01e-9a4f3c5a1c21",
+    "cadastro": {
+        "nome": "Gael Rodrigues",
+        "cpf": "489.561.302-05",
+        "dt_nascimento": "1988-08-06"
+    },
+    "contato": {
+        "email": "cardosorodrigo@example.net",
+        "tel": "(061) 5417 4982"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RS"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e9c67973-75c6-476e-8175-58003f5ca2e9",
+    "cadastro": {
+        "nome": "Mateus Viana",
+        "cpf": "810.625.497-67",
+        "dt_nascimento": "2005-10-24"
+    },
+    "contato": {
+        "email": "fernandesbenjamin@example.com",
+        "tel": "(071) 4869 7363"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+    }
+}

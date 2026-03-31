@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a6b2dd8e-e4ed-410e-be01-719734309637",
+    "cadastro": {
+        "nome": "Ana Cecília Costela",
+        "cpf": "731.295.684-09",
+        "dt_nascimento": "1983-09-22"
+    },
+    "contato": {
+        "email": "moraesana@example.com",
+        "tel": "+55 21 3741 4077"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "b94ba7ee-3f74-49df-96b7-d75b7f9ce7f3",
+    "cadastro": {
+        "nome": "Maria Fernanda Freitas",
+        "cpf": "964.213.587-64",
+        "dt_nascimento": "1983-12-19"
+    },
+    "contato": {
+        "email": "nsantos@example.com",
+        "tel": "0500 930 8304"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

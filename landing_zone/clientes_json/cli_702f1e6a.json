@@ -1,0 +1,16 @@
+{
+    "id_cliente": "702f1e6a-bb71-450e-9b49-e2dc332ae7c9",
+    "cadastro": {
+        "nome": "Natália da Rocha",
+        "cpf": "169.074.853-20",
+        "dt_nascimento": "2001-03-18"
+    },
+    "contato": {
+        "email": "teixeiraheloisa@example.org",
+        "tel": "+55 (081) 2299 4897"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

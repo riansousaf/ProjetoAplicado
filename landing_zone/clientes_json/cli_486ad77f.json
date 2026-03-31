@@ -1,0 +1,16 @@
+{
+    "id_cliente": "486ad77f-650b-41b7-b131-05533d2c3bb0",
+    "cadastro": {
+        "nome": "Valentina Siqueira",
+        "cpf": "261.309.874-04",
+        "dt_nascimento": "1972-10-24"
+    },
+    "contato": {
+        "email": "hcassiano@example.com",
+        "tel": "+55 61 7820-0105"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "BA"
+    }
+}

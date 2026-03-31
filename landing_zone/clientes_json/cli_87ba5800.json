@@ -1,0 +1,16 @@
+{
+    "id_cliente": "87ba5800-8cc3-4d10-b547-aa18807ad226",
+    "cadastro": {
+        "nome": "Lorenzo Alves",
+        "cpf": "087.319.546-93",
+        "dt_nascimento": "2004-08-14"
+    },
+    "contato": {
+        "email": "miguel01@example.org",
+        "tel": "(031) 2320 0546"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "RS"
+    }
+}

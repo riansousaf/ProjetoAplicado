@@ -1,0 +1,16 @@
+{
+    "id_cliente": "da650ac3-5ea7-47fd-9264-04be04ff4eea",
+    "cadastro": {
+        "nome": "Dr. Lorenzo Pinto",
+        "cpf": "896.425.730-83",
+        "dt_nascimento": "1969-10-27"
+    },
+    "contato": {
+        "email": "sousasabrina@example.com",
+        "tel": "84 5992-2365"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "BA"
+    }
+}

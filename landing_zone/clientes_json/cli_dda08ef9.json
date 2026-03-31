@@ -1,0 +1,16 @@
+{
+    "id_cliente": "dda08ef9-e5ab-4adc-ba03-9252ad456243",
+    "cadastro": {
+        "nome": "Ryan Pastor",
+        "cpf": "715.984.603-66",
+        "dt_nascimento": "2004-08-29"
+    },
+    "contato": {
+        "email": "isis31@example.org",
+        "tel": "(031) 5035-0828"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}

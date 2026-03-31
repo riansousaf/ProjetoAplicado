@@ -1,0 +1,16 @@
+{
+    "id_cliente": "79bf86f7-8b58-45bd-b5be-0cc0962edafd",
+    "cadastro": {
+        "nome": "Heloisa Nascimento",
+        "cpf": "768.450.392-83",
+        "dt_nascimento": "1983-09-12"
+    },
+    "contato": {
+        "email": "mathias97@example.net",
+        "tel": "+55 71 4524 7821"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "77afb4c4-9412-4feb-9cce-1d6f70c0aefa",
+    "cadastro": {
+        "nome": "Luna Brito",
+        "cpf": "673.140.829-87",
+        "dt_nascimento": "2008-03-01"
+    },
+    "contato": {
+        "email": "ryan45@example.com",
+        "tel": "11 0703 9117"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "RJ"
+    }
+}

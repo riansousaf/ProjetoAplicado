@@ -1,0 +1,16 @@
+{
+    "id_cliente": "69b75bc7-31ba-44e6-bf65-fc7bc0aeb52a",
+    "cadastro": {
+        "nome": "Dr. Pietro Pastor",
+        "cpf": "106.372.489-96",
+        "dt_nascimento": "1959-01-27"
+    },
+    "contato": {
+        "email": "nicole77@example.net",
+        "tel": "(071) 6089-4726"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RJ"
+    }
+}

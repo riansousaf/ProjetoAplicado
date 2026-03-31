@@ -1,0 +1,16 @@
+{
+    "id_cliente": "e87792e0-6bae-45b4-9baf-39f0b81b90a4",
+    "cadastro": {
+        "nome": "Danilo Correia",
+        "cpf": "169.342.875-09",
+        "dt_nascimento": "1956-09-11"
+    },
+    "contato": {
+        "email": "danilo20@example.org",
+        "tel": "+55 (081) 9236 4114"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "RS"
+    }
+}

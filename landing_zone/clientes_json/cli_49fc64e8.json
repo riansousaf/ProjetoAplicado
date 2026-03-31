@@ -1,0 +1,16 @@
+{
+    "id_cliente": "49fc64e8-6ff9-4d7e-a3ae-061b0cc7ffca",
+    "cadastro": {
+        "nome": "Pietro Macedo",
+        "cpf": "539.184.702-88",
+        "dt_nascimento": "1971-12-25"
+    },
+    "contato": {
+        "email": "ryan70@example.org",
+        "tel": "+55 71 0144 6136"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "SP"
+    }
+}

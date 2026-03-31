@@ -1,0 +1,16 @@
+{
+    "id_cliente": "953788b3-0ce3-41bd-8da7-f65c352aab52",
+    "cadastro": {
+        "nome": "Sr. Matheus Macedo",
+        "cpf": "126.598.407-76",
+        "dt_nascimento": "2005-01-19"
+    },
+    "contato": {
+        "email": "riosmaria-fernanda@example.com",
+        "tel": "(041) 1976 0256"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "MG"
+    }
+}

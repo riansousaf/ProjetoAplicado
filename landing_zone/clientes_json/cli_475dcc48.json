@@ -1,0 +1,16 @@
+{
+    "id_cliente": "475dcc48-7c54-4ee9-b188-0b3c1a542596",
+    "cadastro": {
+        "nome": "Dra. Rafaela Andrade",
+        "cpf": "807.659.234-83",
+        "dt_nascimento": "1980-04-06"
+    },
+    "contato": {
+        "email": "qsouza@example.com",
+        "tel": "+55 71 7816-2951"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a64e51b4-0d1c-451b-a675-23e980386883",
+    "cadastro": {
+        "nome": "Luiz Henrique Peixoto",
+        "cpf": "850.691.743-39",
+        "dt_nascimento": "1961-11-07"
+    },
+    "contato": {
+        "email": "nascimentokamilly@example.org",
+        "tel": "0500-779-2300"
+    },
+    "localidade": {
+        "cidade": "Belo Horizonte",
+        "uf": "SP"
+    }
+}

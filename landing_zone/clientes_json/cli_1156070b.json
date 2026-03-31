@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1156070b-a887-4d01-912e-5b7279ce1d1c",
+    "cadastro": {
+        "nome": "Francisco Dias",
+        "cpf": "250.486.379-92",
+        "dt_nascimento": "1999-09-22"
+    },
+    "contato": {
+        "email": "luizada-costa@example.com",
+        "tel": "(041) 1870-3218"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "SP"
+    }
+}

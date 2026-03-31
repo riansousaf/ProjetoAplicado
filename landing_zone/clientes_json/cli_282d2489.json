@@ -1,0 +1,16 @@
+{
+    "id_cliente": "282d2489-2787-4fb9-a522-8bf1bf39accf",
+    "cadastro": {
+        "nome": "Bruna Cavalcante",
+        "cpf": "972.685.104-11",
+        "dt_nascimento": "1960-08-01"
+    },
+    "contato": {
+        "email": "juan05@example.org",
+        "tel": "+55 81 8878-9354"
+    },
+    "localidade": {
+        "cidade": "Porto Alegre",
+        "uf": "PR"
+    }
+}

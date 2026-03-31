@@ -1,0 +1,16 @@
+{
+    "id_cliente": "3c6f83ab-ccd8-4eb5-8f21-3908aa258e8e",
+    "cadastro": {
+        "nome": "Isaque da Paz",
+        "cpf": "138.546.207-80",
+        "dt_nascimento": "1999-08-01"
+    },
+    "contato": {
+        "email": "marcos-viniciuscorreia@example.org",
+        "tel": "(051) 6526 9663"
+    },
+    "localidade": {
+        "cidade": "Rio de Janeiro",
+        "uf": "BA"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4c85f5d6-a01b-4daa-a4f1-09a0ce20196d",
+    "cadastro": {
+        "nome": "Rael Viana",
+        "cpf": "903.542.187-60",
+        "dt_nascimento": "1970-01-28"
+    },
+    "contato": {
+        "email": "bella35@example.org",
+        "tel": "0300 554 1736"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+    }
+}

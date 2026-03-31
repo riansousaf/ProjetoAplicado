@@ -1,0 +1,16 @@
+{
+    "id_cliente": "1f5fb854-c126-4bb4-a049-b5771742d0c1",
+    "cadastro": {
+        "nome": "Maria Alice Rodrigues",
+        "cpf": "982.645.031-60",
+        "dt_nascimento": "1960-10-13"
+    },
+    "contato": {
+        "email": "luizamonteiro@example.com",
+        "tel": "51 4898 6105"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "SP"
+    }
+}

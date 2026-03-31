@@ -1,0 +1,16 @@
+{
+    "id_cliente": "046b53b6-020b-4b30-800b-9553c2d6f7da",
+    "cadastro": {
+        "nome": "Ana Clara Nascimento",
+        "cpf": "502.649.387-47",
+        "dt_nascimento": "1998-07-28"
+    },
+    "contato": {
+        "email": "da-cruzfrancisco@example.com",
+        "tel": "+55 21 3403-4960"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+    }
+}

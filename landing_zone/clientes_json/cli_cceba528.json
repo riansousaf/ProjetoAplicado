@@ -1,0 +1,16 @@
+{
+    "id_cliente": "cceba528-a86e-4f0f-ab3f-49b5ecc61893",
+    "cadastro": {
+        "nome": "Dr. Breno Borges",
+        "cpf": "015.247.386-62",
+        "dt_nascimento": "1967-09-11"
+    },
+    "contato": {
+        "email": "luiz-felipeleao@example.com",
+        "tel": "21 5474-9102"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "MG"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "4e251685-49e4-4282-9b87-c488cd75db59",
+    "cadastro": {
+        "nome": "Sra. Giovanna Aragão",
+        "cpf": "431.096.782-50",
+        "dt_nascimento": "1961-02-23"
+    },
+    "contato": {
+        "email": "joao-guilhermeabreu@example.net",
+        "tel": "(011) 3346 2057"
+    },
+    "localidade": {
+        "cidade": "Salvador",
+        "uf": "RJ"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "id_cliente": "a24d684d-8375-4ff8-93fc-e494764eebbf",
+    "cadastro": {
+        "nome": "Alexia Melo",
+        "cpf": "364.820.759-83",
+        "dt_nascimento": "1980-07-05"
+    },
+    "contato": {
+        "email": "luancarvalho@example.com",
+        "tel": "21 1888-5738"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "BA"
+    }
+}

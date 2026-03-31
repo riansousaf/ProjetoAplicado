@@ -1,0 +1,16 @@
+{
+    "id_cliente": "7ad29cee-20c2-4454-b6f2-83d74a1c01aa",
+    "cadastro": {
+        "nome": "Renan Pastor",
+        "cpf": "951.324.670-16",
+        "dt_nascimento": "1966-09-15"
+    },
+    "contato": {
+        "email": "limajoana@example.net",
+        "tel": "+55 (084) 8145 3254"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "BA"
+    }
+}

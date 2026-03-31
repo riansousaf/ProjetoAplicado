@@ -1,0 +1,16 @@
+{
+    "id_cliente": "fd5ca383-92c4-4c3c-8ce5-24530d4fa83a",
+    "cadastro": {
+        "nome": "Sra. Melina Vasconcelos",
+        "cpf": "564.398.027-47",
+        "dt_nascimento": "1994-06-25"
+    },
+    "contato": {
+        "email": "rodriguesamanda@example.org",
+        "tel": "+55 (081) 5201-9393"
+    },
+    "localidade": {
+        "cidade": "São Paulo",
+        "uf": "SP"
+    }
+}

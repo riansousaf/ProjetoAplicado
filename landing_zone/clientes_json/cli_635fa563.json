@@ -1,0 +1,16 @@
+{
+    "id_cliente": "635fa563-2d72-4cf0-b6d5-890747b98a69",
+    "cadastro": {
+        "nome": "João Gabriel Rocha",
+        "cpf": "861.043.729-96",
+        "dt_nascimento": "1986-06-17"
+    },
+    "contato": {
+        "email": "vitoria77@example.org",
+        "tel": "+55 (021) 5024 8809"
+    },
+    "localidade": {
+        "cidade": "Curitiba",
+        "uf": "BA"
+    }
+}
